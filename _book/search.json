@@ -1,0 +1,642 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "My Portfolio",
+    "section": "",
+    "text": "0.1 About This Portfolio\nThis book is a compilation of data analyses completed as part of PSYC 7750G: Reproducible Psychological Research (Fall 2025).\nIt integrates multiple assignments exploring real-world datasets — including NYC Open Data, survey data on streaming preferences, and wage outcomes — using R for data cleaning, visualization, and statistical modeling.\nThe goal is to demonstrate reproducible research practices, from data wrangling to interpretation, while building skills in statistical reasoning, visualization, and reporting.\nEach chapter provides context, methods, and clear explanations so readers can follow and replicate the analyses independently.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Data-Driven Insights in Psychology</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/about.html",
+    "href": "chapters/about.html",
+    "title": "2  about",
+    "section": "",
+    "text": "3 About\nThis chapter introduces me and provides context for my portfolio.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>about</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/rscript_to_rmd.html",
+    "href": "chapters/rscript_to_rmd.html",
+    "title": "2  R Script to R Markdown Report",
+    "section": "",
+    "text": "3 R Script to R Markdown Report",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>R Script to R Markdown Report</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/law_firm_analysis.html",
+    "href": "chapters/law_firm_analysis.html",
+    "title": "3  Law Firm Analysis",
+    "section": "",
+    "text": "4 Law Firm Analysis",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Law Firm Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/exercise_sleep_analytics.html",
+    "href": "chapters/exercise_sleep_analytics.html",
+    "title": "4  Exercise and Sleep Analytics",
+    "section": "",
+    "text": "5 Exercise and Sleep Analytics",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Exercise and Sleep Analytics</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/nba_team_performance.html",
+    "href": "chapters/nba_team_performance.html",
+    "title": "5  NBA Analytics - Team Performance",
+    "section": "",
+    "text": "6 NBA Analytics - Exploring Team Performance Through Reproducible Analysis",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>NBA Analytics - Team Performance</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/florida_crime_analytics.html",
+    "href": "chapters/florida_crime_analytics.html",
+    "title": "6  Florida Crime Analytics",
+    "section": "",
+    "text": "7 Florida Crime Analytics - Uncovering the Root of Florida’s Crime Surge",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Florida Crime Analytics</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/streaming_analytics.html",
+    "href": "chapters/streaming_analytics.html",
+    "title": "7  streaming_analytics",
+    "section": "",
+    "text": "8 Streaming Analytics - Understanding Platform Popularity Across Age Groups",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>streaming_analytics</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/wage_analytics.html",
+    "href": "chapters/wage_analytics.html",
+    "title": "8  wage_analytics",
+    "section": "",
+    "text": "9 Wage Analytics - Predicting High vs. Low Earners Using Logistic Regression",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>wage_analytics</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/rmd_shiny_nyc311.html",
+    "href": "chapters/rmd_shiny_nyc311.html",
+    "title": "9  rmd_shiny_nyc311",
+    "section": "",
+    "text": "10 RMarkdown, Shiny, and NYC 311 Data",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>rmd_shiny_nyc311</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/references.html",
+    "href": "chapters/references.html",
+    "title": "11  references",
+    "section": "",
+    "text": "12 References\nThis chapter lists all references and sources used in the portfolio.",
+    "crumbs": [
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>references</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/final_reflection.html",
+    "href": "chapters/final_reflection.html",
+    "title": "11  final_reflection",
+    "section": "",
+    "text": "12 Final Reflection\nThis Semester has been an incredible journey in psychological research and data analysis. Working through multiple assignments and projects in R, including data cleaning, visualization, and statistical modeling, has not only deepended my understanding of analytical techniques but also strengthened my confidence as a researcher.",
+    "crumbs": [
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>final_reflection</span>"
+    ]
+  },
+  {
+    "objectID": "index.html#about-this-portfolio",
+    "href": "index.html#about-this-portfolio",
+    "title": "My Portfolio",
+    "section": "",
+    "text": "Note\n\n\n\nThis portfolio was migrated from a Bookdown project to a Quarto Book to support modern reproducible publishing and professional presentation.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Data-Driven Insights in Psychology</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/rscript_to_rmd.html#setup",
+    "href": "chapters/rscript_to_rmd.html#setup",
+    "title": "2  R Script to R Markdown Report",
+    "section": "3.2 Setup",
+    "text": "3.2 Setup",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>R Script to R Markdown Report</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/rscript_to_rmd.html#introduction",
+    "href": "chapters/rscript_to_rmd.html#introduction",
+    "title": "2  R Script to R Markdown Report",
+    "section": "3.1 Introduction",
+    "text": "3.1 Introduction\nThis report explores the NYPD Shooting Incidents dataset using R. The workflow demonstrates how to acquire, clean, and visualize open-source data in a reproducible way.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>R Script to R Markdown Report</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/rscript_to_rmd.html#loading-the-data",
+    "href": "chapters/rscript_to_rmd.html#loading-the-data",
+    "title": "2  R Script to R Markdown Report",
+    "section": "3.3 Loading the Data",
+    "text": "3.3 Loading the Data\n\n# Load CSV from data folder\nshooting_data &lt;- read_csv(\"../data/nypd_shootings.csv\", skip = 1) %&gt;%\n  clean_names()\n\nRows: 29744 Columns: 21\n── Column specification ────────────────────────────────────────────────────────\nDelimiter: \",\"\nchr  (12): OCCUR_DATE, BORO, LOC_OF_OCCUR_DESC, LOC_CLASSFCTN_DESC, LOCATION...\ndbl   (5): INCIDENT_KEY, PRECINCT, JURISDICTION_CODE, Latitude, Longitude\nnum   (2): X_COORD_CD, Y_COORD_CD\nlgl   (1): STATISTICAL_MURDER_FLAG\ntime  (1): OCCUR_TIME\n\nℹ Use `spec()` to retrieve the full column specification for this data.\nℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.\n\n# Preview data\nhead(shooting_data)\n\n# A tibble: 6 × 21\n  incident_key occur_date occur_time boro     loc_of_occur_desc precinct\n         &lt;dbl&gt; &lt;chr&gt;      &lt;time&gt;     &lt;chr&gt;    &lt;chr&gt;                &lt;dbl&gt;\n1    231974218 08/09/2021 01:06      BRONX    &lt;NA&gt;                    40\n2    177934247 04/07/2018 19:48      BROOKLYN &lt;NA&gt;                    79\n3    255028563 12/02/2022 22:57      BRONX    OUTSIDE                 47\n4     25384540 11/19/2006 01:50      BROOKLYN &lt;NA&gt;                    66\n5     72616285 05/09/2010 01:58      BRONX    &lt;NA&gt;                    46\n6     85875439 07/22/2012 21:35      BRONX    &lt;NA&gt;                    42\n# ℹ 15 more variables: jurisdiction_code &lt;dbl&gt;, loc_classfctn_desc &lt;chr&gt;,\n#   location_desc &lt;chr&gt;, statistical_murder_flag &lt;lgl&gt;, perp_age_group &lt;chr&gt;,\n#   perp_sex &lt;chr&gt;, perp_race &lt;chr&gt;, vic_age_group &lt;chr&gt;, vic_sex &lt;chr&gt;,\n#   vic_race &lt;chr&gt;, x_coord_cd &lt;dbl&gt;, y_coord_cd &lt;dbl&gt;, latitude &lt;dbl&gt;,\n#   longitude &lt;dbl&gt;, lon_lat &lt;chr&gt;\n\n# Show row count\nnrow(shooting_data)\n\n[1] 29744\n\n\nThe dataset contains 29744 shooting incident records.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>R Script to R Markdown Report</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/rscript_to_rmd.html#data-cleaning",
+    "href": "chapters/rscript_to_rmd.html#data-cleaning",
+    "title": "2  R Script to R Markdown Report",
+    "section": "3.4 Data Cleaning",
+    "text": "3.4 Data Cleaning\n\nshooting_clean &lt;- shooting_data %&gt;%\n  filter(!is.na(occur_date)) %&gt;%\n  mutate(\n    occur_date = mdy(occur_date),   \n    occur_time = hm(occur_time),\n    hour = hour(occur_time),\n    \n    time_of_day = case_when(\n      hour &gt;= 5 & hour &lt; 12 ~ \"Morning\",\n      hour &gt;= 12 & hour &lt; 17 ~ \"Afternoon\",\n      hour &gt;= 17 & hour &lt; 21 ~ \"Evening\",\n      TRUE ~ \"Night\"\n    ),\n    \n    borough = str_to_title(boro)\n  )\n\nWarning: There was 1 warning in `mutate()`.\nℹ In argument: `occur_time = hm(occur_time)`.\nCaused by warning in `.parse_hms()`:\n! Some strings failed to parse\n\n\nI cleaned the dataset by removing rows with missing dates, creating a time-of-day variable, and standardizing borough names.\n\n[!callout-tip] Cleaning data is a crucial step in reproducible analysis. Creating derived variables, like time_of_day, and standardizing categorical names ensures that your visualizations and summaries are accurate and interpretable.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>R Script to R Markdown Report</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/rscript_to_rmd.html#insights",
+    "href": "chapters/rscript_to_rmd.html#insights",
+    "title": "2  R Script to R Markdown Report",
+    "section": "3.5 Insights",
+    "text": "3.5 Insights\n\nborough_counts &lt;- shooting_clean %&gt;%\n  count(borough, sort = TRUE)\n\nborough_counts\n\n# A tibble: 5 × 2\n  borough           n\n  &lt;chr&gt;         &lt;int&gt;\n1 Brooklyn      11685\n2 Bronx          8834\n3 Queens         4426\n4 Manhattan      3977\n5 Staten Island   822\n\n\nThe borough with the most shootings is Brooklyn.\n\nkable(borough_counts, caption = \"Distribution of Shooting Incidents by Borough\")\n\n\nDistribution of Shooting Incidents by Borough\n\n\nborough\nn\n\n\n\n\nBrooklyn\n11685\n\n\nBronx\n8834\n\n\nQueens\n4426\n\n\nManhattan\n3977\n\n\nStaten Island\n822",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>R Script to R Markdown Report</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/rscript_to_rmd.html#visualizations",
+    "href": "chapters/rscript_to_rmd.html#visualizations",
+    "title": "2  R Script to R Markdown Report",
+    "section": "3.6 Visualizations",
+    "text": "3.6 Visualizations\n\nggplot(shooting_clean, aes(x = time_of_day)) +\n  geom_bar(fill = \"steelblue\") +\n  labs(\n    title = \"Shooting Incidents by Time of Day\",\n    x = \"Time of Day\",\n    y = \"Count of Incidents\"\n  ) +\n  theme_minimal()\n\n\n\n\n\n\n\n\nThe bar plot above shows how shootings are distributed across times of the day.\n\nggplot(shooting_clean, aes(x = borough)) +\n  geom_bar(fill = \"darkred\") +\n  labs(\n    title = \"Shooting Incidents by Borough\",\n    x = \"Borough\",\n    y = \"Count of Incidents\"\n  ) +\n  theme_minimal()\n\n\n\n\n\n\n\n\nThis plot shows which boroughs experience the highest number of incidents.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>R Script to R Markdown Report</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/rscript_to_rmd.html#reflection",
+    "href": "chapters/rscript_to_rmd.html#reflection",
+    "title": "2  R Script to R Markdown Report",
+    "section": "3.7 Reflection",
+    "text": "3.7 Reflection\nLearning Quarto and R Markdown has shown me how to keep code, results, and explanations in one place. This improves transparency and reproducibility.\nThis workflow will be especially useful for my future thesis research on climate change and peer anxiety/influence because it allows me to clearly document each analysis step and communicate findings effectively.\nUsing reproducible reports also encourages clearer interpretation of results and improves how findings are shared with others.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>R Script to R Markdown Report</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/exercise_sleep_analytics.html#chapter-introduction",
+    "href": "chapters/exercise_sleep_analytics.html#chapter-introduction",
+    "title": "4  Exercise and Sleep Analytics",
+    "section": "5.1 Chapter Introduction",
+    "text": "5.1 Chapter Introduction\nThis midterm assignment examines whether different types of exercise are associated with changes in sleep duration and sleep quality. Using survey and sleep diary data, I apply data cleaning, data merging, descriptive statistics, visualizations, t-tests, and ANOVA techniques to evaluate how Aerobic, Resistance, and Control exercise groups differ in sleep outcomes. Particular attention is paid to careful data cleaning, as errors in categorical variables can have cascading effects on analyses and interpretation.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Exercise and Sleep Analytics</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/exercise_sleep_analytics.html#setup",
+    "href": "chapters/exercise_sleep_analytics.html#setup",
+    "title": "4  Exercise and Sleep Analytics",
+    "section": "5.2 Setup",
+    "text": "5.2 Setup\n\nknitr::opts_chunk$set(echo = TRUE, warning = FALSE, message = FALSE)\n\nlibrary(tidyverse)\n\nWarning: package 'ggplot2' was built under R version 4.5.2\n\n\nWarning: package 'tibble' was built under R version 4.5.2\n\n\nWarning: package 'dplyr' was built under R version 4.5.2\n\n\n── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──\n✔ dplyr     1.2.0     ✔ readr     2.1.5\n✔ forcats   1.0.1     ✔ stringr   1.5.1\n✔ ggplot2   4.0.2     ✔ tibble    3.3.1\n✔ lubridate 1.9.4     ✔ tidyr     1.3.1\n✔ purrr     1.1.0     \n── Conflicts ────────────────────────────────────────── tidyverse_conflicts() ──\n✖ dplyr::filter() masks stats::filter()\n✖ dplyr::lag()    masks stats::lag()\nℹ Use the conflicted package (&lt;http://conflicted.r-lib.org/&gt;) to force all conflicts to become errors\n\nlibrary(readxl)\nlibrary(janitor)\n\n\nAttaching package: 'janitor'\n\nThe following objects are masked from 'package:stats':\n\n    chisq.test, fisher.test\n\nlibrary(rstatix)\n\n\nAttaching package: 'rstatix'\n\nThe following object is masked from 'package:janitor':\n\n    make_clean_names\n\nThe following object is masked from 'package:stats':\n\n    filter\n\nlibrary(ggplot2)\nlibrary(supernova)\nlibrary(emmeans)\n\nWelcome to emmeans.\nCaution: You lose important information if you filter this package's results.\nSee '? untidy'\n\nlibrary(knitr)\nlibrary(kableExtra)\n\n\nAttaching package: 'kableExtra'\n\nThe following object is masked from 'package:dplyr':\n\n    group_rows\n\nlibrary(here)\n\nhere() starts at /Users/emmatupone/Documents/R Quarto Assignment/redo-quarto-assignment/quarto-portfolio-assignment",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Exercise and Sleep Analytics</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/exercise_sleep_analytics.html#data-import",
+    "href": "chapters/exercise_sleep_analytics.html#data-import",
+    "title": "4  Exercise and Sleep Analytics",
+    "section": "5.3 Data Import",
+    "text": "5.3 Data Import\n\nexcel_file &lt;- here::here(\"data\", \"midterm_sleep_exercise.xlsx\")\nsheets &lt;- excel_sheets(excel_file)\n\nparticipant_info_midterm &lt;- read_excel(excel_file, sheet = sheets[1]) %&gt;% clean_names()\nsleep_data_midterm &lt;- read_excel(excel_file, sheet = sheets[2]) %&gt;% clean_names()\n\nglimpse(participant_info_midterm)\n\nRows: 100\nColumns: 4\n$ id             &lt;chr&gt; \"P001\", \"P002\", \"P003\", \"P004\", \"P005\", \"P006\", \"P007\",…\n$ exercise_group &lt;chr&gt; \"NONE\", \"Nonee\", \"None\", \"None\", \"None\", \"None\", \"None\"…\n$ sex            &lt;chr&gt; \"Male\", \"Malee\", \"Female\", \"Female\", \"Male\", \"Female\", …\n$ age            &lt;dbl&gt; 35, 57, 26, 29, 33, 33, 32, 30, 37, 28, 30, 20, 42, 31,…\n\nglimpse(sleep_data_midterm)\n\nRows: 100\nColumns: 4\n$ id               &lt;chr&gt; \"P001\", \"P002\", \"P003\", \"P004\", \"P005\", \"P006\", \"P007…\n$ pre_sleep        &lt;chr&gt; \"zzz-5.8\", \"Sleep-6.6\", NA, \"SLEEP-7.2\", \"score-7.4\",…\n$ post_sleep       &lt;dbl&gt; 4.7, 7.4, 6.2, 7.3, 7.4, 7.1, 6.7, 9.0, 5.1, 6.3, 6.2…\n$ sleep_efficiency &lt;dbl&gt; 81.6, 75.7, 82.9, 83.6, 83.5, 88.5, 83.6, 73.4, 88.2,…",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Exercise and Sleep Analytics</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/exercise_sleep_analytics.html#data-cleaning-and-merging",
+    "href": "chapters/exercise_sleep_analytics.html#data-cleaning-and-merging",
+    "title": "4  Exercise and Sleep Analytics",
+    "section": "5.4 Data Cleaning and Merging",
+    "text": "5.4 Data Cleaning and Merging\n\nnames(participant_info_midterm)\n\n[1] \"id\"             \"exercise_group\" \"sex\"            \"age\"           \n\nnames(sleep_data_midterm)\n\n[1] \"id\"               \"pre_sleep\"        \"post_sleep\"       \"sleep_efficiency\"\n\n\n\n# Standardize 'sex' and 'exercise_group' columns\nparticipant_info_midterm &lt;- participant_info_midterm %&gt;%\n  mutate(\n    sex = case_when(\n      tolower(sex) %in% c(\"m\", \"male\", \"mal\", \"mae\") ~ \"Male\",\n      tolower(sex) %in% c(\"f\", \"female\", \"fem\", \"femalee\", \"femal\") ~ \"Female\",\n      TRUE ~ NA_character_\n    ),\n  # Standardize 'exercise_group' column\n  exercise_group = case_when(\n    tolower(exercise_group) %in% c(\"aerobic\", \"cardio\", \"c\", \"cardio+weights\", \"c+w\") ~ \"Aerobic\",\n    tolower(exercise_group) %in% c(\"resistance\", \"weights\", \"weightsss\", \"weightz\") ~ \"Resistance\",\n    tolower(exercise_group) %in% c(\"control\", \"none\", \"n\", \"cw\", \"nonee\") ~ \"Control\",\n    TRUE ~ NA_character_\n  ),\n  exercise_group = factor(exercise_group)\n) %&gt;%\nfilter(!is.na(exercise_group))  # remove unmatched/NA rows\n\n# Merge on 'id' column\nsleep_merged &lt;- left_join(participant_info_midterm, sleep_data_midterm, by = \"id\")\nglimpse(sleep_merged)\n\nRows: 100\nColumns: 7\n$ id               &lt;chr&gt; \"P001\", \"P002\", \"P003\", \"P004\", \"P005\", \"P006\", \"P007…\n$ exercise_group   &lt;fct&gt; Control, Control, Control, Control, Control, Control,…\n$ sex              &lt;chr&gt; \"Male\", NA, \"Female\", \"Female\", \"Male\", \"Female\", \"Ma…\n$ age              &lt;dbl&gt; 35, 57, 26, 29, 33, 33, 32, 30, 37, 28, 30, 20, 42, 3…\n$ pre_sleep        &lt;chr&gt; \"zzz-5.8\", \"Sleep-6.6\", NA, \"SLEEP-7.2\", \"score-7.4\",…\n$ post_sleep       &lt;dbl&gt; 4.7, 7.4, 6.2, 7.3, 7.4, 7.1, 6.7, 9.0, 5.1, 6.3, 6.2…\n$ sleep_efficiency &lt;dbl&gt; 81.6, 75.7, 82.9, 83.6, 83.5, 88.5, 83.6, 73.4, 88.2,…",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Exercise and Sleep Analytics</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/exercise_sleep_analytics.html#derived-variables",
+    "href": "chapters/exercise_sleep_analytics.html#derived-variables",
+    "title": "4  Exercise and Sleep Analytics",
+    "section": "5.5 Derived Variables",
+    "text": "5.5 Derived Variables\n\nsleep_merged &lt;- sleep_merged %&gt;%\nmutate(\n  pre_sleep_num = as.numeric(str_extract(as.character(pre_sleep), \"[0-9]+\\\\.?[0-9]*\")),\n  post_sleep_num = as.numeric(str_extract(as.character(post_sleep), \"[0-9]+\\\\.?[0-9]*\")),\n  sleep_difference = post_sleep_num - pre_sleep_num,\n  agegroup2 = case_when(\n    !is.na(age) & age &lt; 40 ~ \"Under40\",\n    !is.na(age) & age &gt;= 40 ~ \"40plus\",\n  TRUE ~ NA_character_\n  )\n) %&gt;%\ndrop_na(sleep_difference)",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Exercise and Sleep Analytics</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/exercise_sleep_analytics.html#descriptive-statistics",
+    "href": "chapters/exercise_sleep_analytics.html#descriptive-statistics",
+    "title": "4  Exercise and Sleep Analytics",
+    "section": "5.6 Descriptive Statistics",
+    "text": "5.6 Descriptive Statistics\n\ndesc_overall &lt;- sleep_merged %&gt;%\n  summarise(\n    n = n(),\n    mean_diff = mean(sleep_difference, na.rm = TRUE),\n    sd_diff = sd(sleep_difference, na.rm = TRUE),\n    min_diff = min(sleep_difference, na.rm = TRUE),\n    max_diff = max(sleep_difference, na.rm = TRUE),\n    mean_eff = mean(sleep_efficiency, na.rm = TRUE),\n    sd_eff = sd(sleep_efficiency, na.rm = TRUE),\n    min_eff = min(sleep_efficiency, na.rm = TRUE),\n    max_eff = max(sleep_efficiency, na.rm = TRUE)\n  )\n\nkable(desc_overall, caption = \"Overall escriptive statistics for sleep change and sleep efficiency across all participants.\") %&gt;%\n  kable_styling(full_width = FALSE)\n\n\nOverall escriptive statistics for sleep change and sleep efficiency across all participants.\n\n\nn\nmean_diff\nsd_diff\nmin_diff\nmax_diff\nmean_eff\nsd_eff\nmin_eff\nmax_eff\n\n\n\n\n86\n0.6825581\n0.6610494\n-1.1\n2.1\n83.77558\n5.973804\n71.7\n101.5\n\n\n\n\n\n\ndesc_group &lt;- sleep_merged %&gt;%\n  group_by(exercise_group) %&gt;%\n  summarise(\n    mean_diff = mean(sleep_difference, na.rm = TRUE),\n    sd_diff = sd(sleep_difference, na.rm = TRUE),\n    mean_eff = mean(sleep_efficiency, na.rm = TRUE),\n    sd_eff = sd(sleep_efficiency, na.rm = TRUE)\n  )\n\nkable(desc_group, caption = \"Descriptive statistics for sleep outcomes by exercise group.\") %&gt;%\n  kable_styling(full_width = FALSE)\n\n\nDescriptive statistics for sleep outcomes by exercise group.\n\n\nexercise_group\nmean_diff\nsd_diff\nmean_eff\nsd_eff\n\n\n\n\nAerobic\n0.9906977\n0.4565992\n86.06977\n5.987826\n\n\nControl\n0.0954545\n0.6622309\n81.50455\n5.786065\n\n\nResistance\n0.6666667\n0.6126445\n81.45714\n4.311331",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Exercise and Sleep Analytics</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/exercise_sleep_analytics.html#visualizations",
+    "href": "chapters/exercise_sleep_analytics.html#visualizations",
+    "title": "4  Exercise and Sleep Analytics",
+    "section": "5.7 Visualizations",
+    "text": "5.7 Visualizations\n\n# Boxplot 1\nggplot(sleep_merged, aes(x = exercise_group, y = sleep_difference)) +\n  geom_boxplot(fill = \"skyblue\") +\n  labs(title = \"Sleep Difference by Exercise Group\",\n       x = \"Exercise Group\",\n       y = \"Change in Sleep Duration (hrs)\") +\n  theme_minimal()\n\n\n\n\nChange in sleep duration (post minus pre) across exercise groups.\n\n\n\n\n\n# Boxplot 2\nggplot(sleep_merged, aes(x = exercise_group, y = sleep_efficiency)) +\n  geom_boxplot(fill = \"tan\") +\n  labs(title = \"Sleep Efficiency by Exercise Group\",\n       x = \"Exercise Group\",\n       y = \"Sleep Efficiency (%)\") +\n  theme_minimal()\n\n\n\n\nRelationship between sleep efficiency and sleep change.\n\n\n\n\n\n# Scatterplot\nggplot(sleep_merged, aes(x = sleep_efficiency, y = sleep_difference, color = exercise_group)) +\n  geom_point(size = 2, alpha = 0.7) +\n  geom_smooth(method = \"lm\", se = FALSE) +\n  labs(title = \"Relationship Between Sleep Efficiency and Sleep Difference\",\n       x = \"Sleep Efficiency (%)\",\n       y = \"Sleep Difference (hrs)\") +\n  theme_minimal()\n\n\n\n\nRelationship between sleep efficiency and sleep change.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Exercise and Sleep Analytics</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/exercise_sleep_analytics.html#visualization-interpretation",
+    "href": "chapters/exercise_sleep_analytics.html#visualization-interpretation",
+    "title": "4  Exercise and Sleep Analytics",
+    "section": "5.8 Visualization Interpretation",
+    "text": "5.8 Visualization Interpretation\nAcross all plots, Aerobic exercise consistently shows the strongest improvements in both sleep duration and efficiency. The Control group shows minimal change, while Resistance exercise produces moderate gains.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Exercise and Sleep Analytics</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/exercise_sleep_analytics.html#t-tests",
+    "href": "chapters/exercise_sleep_analytics.html#t-tests",
+    "title": "4  Exercise and Sleep Analytics",
+    "section": "5.9 T-tests",
+    "text": "5.9 T-tests\n\ntable(sleep_merged$sex)\n\n\nFemale   Male \n    49     36 \n\ntable(sleep_merged$agegroup2)\n\n\n 40plus Under40 \n     19      67 \n\n\n\nsleep_merged &lt;- sleep_merged %&gt;%\n  mutate(\n    sex = case_when(\n      tolower(sex) %in% c(\"m\", \"male\", \"mal\", \"mae\") ~ \"Male\",\n      tolower(sex) %in% c(\"f\", \"female\", \"fem\", \"femalee\", \"femal\") ~ \"Female\",\n      TRUE ~ NA_character_\n    )\n  )\n\n\ntable(sleep_merged$sex)\n\n\nFemale   Male \n    49     36 \n\n\n\nsleep_merged &lt;- sleep_merged %&gt;%\n  mutate(\n    agegroup2 = case_when(\n      !is.na(age) & age &lt; 40 ~ \"Under40\",\n      !is.na(age) & age &gt;= 40 ~ \"40plus\",\n      TRUE ~ NA_character_\n    )\n  )\n\n\ntable(sleep_merged$agegroup2)\n\n\n 40plus Under40 \n     19      67 \n\n\n\n# Filter to remove NA in grouping variables and sex\nt_sex &lt;- sleep_merged %&gt;% filter(!is.na(sex)) %&gt;% t_test(sleep_difference ~ sex)\nt_age &lt;- sleep_merged %&gt;% filter(!is.na(agegroup2)) %&gt;% t_test(sleep_difference ~ agegroup2)\n\nkable(t_sex, caption = \"T-test: Sleep Difference by Sex\") %&gt;% kable_styling(full_width = FALSE)\n\n\nT-test: Sleep Difference by Sex\n\n\n.y.\ngroup1\ngroup2\nn1\nn2\nstatistic\ndf\np\n\n\n\n\nsleep_difference\nFemale\nMale\n49\n36\n1.603951\n75.02393\n0.113\n\n\n\n\nkable(t_age, caption = \"T-test: Sleep Difference by Age Group\") %&gt;% kable_styling(full_width = FALSE)\n\n\nT-test: Sleep Difference by Age Group\n\n\n.y.\ngroup1\ngroup2\nn1\nn2\nstatistic\ndf\np\n\n\n\n\nsleep_difference\n40plus\nUnder40\n19\n67\n1.374558\n36.66202\n0.178\n\n\n\n\n\n\n[!callout-warning] Statistically significant t-test results do not always imply meaningful practical differences. Always interpret p-values alongside effect sizes and context.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Exercise and Sleep Analytics</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/exercise_sleep_analytics.html#anovas-and-post-hocs",
+    "href": "chapters/exercise_sleep_analytics.html#anovas-and-post-hocs",
+    "title": "4  Exercise and Sleep Analytics",
+    "section": "5.10 ANOVAs and Post-hocs",
+    "text": "5.10 ANOVAs and Post-hocs\n\ntable(sleep_merged$exercise_group)\n\n\n   Aerobic    Control Resistance \n        43         22         21 \n\n\n\n# Count per group\nsleep_merged %&gt;% group_by(exercise_group) %&gt;% summarise(n = n())\n\n# A tibble: 3 × 2\n  exercise_group     n\n  &lt;fct&gt;          &lt;int&gt;\n1 Aerobic           43\n2 Control           22\n3 Resistance        21\n\n# Check for constant values\nsleep_merged %&gt;% group_by(exercise_group) %&gt;% summarise(sd_diff = sd(sleep_difference, na.rm = TRUE),\n                                                       sd_eff = sd(sleep_efficiency, na.rm = TRUE))\n\n# A tibble: 3 × 3\n  exercise_group sd_diff sd_eff\n  &lt;fct&gt;            &lt;dbl&gt;  &lt;dbl&gt;\n1 Aerobic          0.457   5.99\n2 Control          0.662   5.79\n3 Resistance       0.613   4.31\n\n\n\n# Ensure each group has at least 2 participants\nsleep_merged_anova &lt;- sleep_merged %&gt;%\n  group_by(exercise_group) %&gt;%\n  filter(n() &gt; 1) %&gt;%\n  ungroup() %&gt;%\n  mutate(exercise_group = factor(exercise_group))\n\n# Check counts\ntable(sleep_merged_anova$exercise_group)\n\n\n   Aerobic    Control Resistance \n        43         22         21 \n\n# Run ANOVAs\nanova_diff &lt;- aov(sleep_difference ~ exercise_group, data = sleep_merged_anova)\nanova_eff  &lt;- aov(sleep_efficiency ~ exercise_group, data = sleep_merged_anova)\n\n# ANOVA tables\nkable(broom::tidy(anova_diff), caption = \"ANOVA: Sleep Difference by Exercise Group\") %&gt;%\n  kable_styling(full_width = FALSE)\n\n\nANOVA: Sleep Difference by Exercise Group\n\n\nterm\ndf\nsumsq\nmeansq\nstatistic\np.value\n\n\n\n\nexercise_group\n2\n11.67135\n5.8356730\n19.01506\n2e-07\n\n\nResiduals\n83\n25.47249\n0.3068975\nNA\nNA\n\n\n\n\nsupernova(anova_diff)\n\n Analysis of Variance Table (Type III SS)\n Model: sleep_difference ~ exercise_group\n\n                             SS df    MS      F   PRE     p\n ----- --------------- | ------ -- ----- ------ ----- -----\n Model (error reduced) | 11.671  2 5.836 19.015 .3142 .0000\n Error (from model)    | 25.472 83 0.307                   \n ----- --------------- | ------ -- ----- ------ ----- -----\n Total (empty model)   | 37.144 85 0.437                   \n\nkable(broom::tidy(anova_eff), caption = \"ANOVA: Sleep Efficiency by Exercise Group\") %&gt;%\n  kable_styling(full_width = FALSE)\n\n\nANOVA: Sleep Efficiency by Exercise Group\n\n\nterm\ndf\nsumsq\nmeansq\nstatistic\np.value\n\n\n\n\nexercise_group\n2\n452.667\n226.33352\n7.279377\n0.0012223\n\n\nResiduals\n83\n2580.672\n31.09243\nNA\nNA\n\n\n\n\nsupernova(anova_eff)\n\n Analysis of Variance Table (Type III SS)\n Model: sleep_efficiency ~ exercise_group\n\n                               SS df      MS     F   PRE     p\n ----- --------------- | -------- -- ------- ----- ----- -----\n Model (error reduced) |  452.667  2 226.334 7.279 .1492 .0012\n Error (from model)    | 2580.672 83  31.092                  \n ----- --------------- | -------- -- ------- ----- ----- -----\n Total (empty model)   | 3033.339 85  35.686                  \n\n# Tukey post-hoc for Sleep Difference\ntukey_diff &lt;- as.data.frame(TukeyHSD(anova_diff)$exercise_group)\ntukey_diff$Comparison &lt;- rownames(tukey_diff)\ntukey_diff &lt;- tukey_diff[, c(\"Comparison\", \"diff\", \"lwr\", \"upr\", \"p adj\")]\n\nkable(tukey_diff, caption = \"Tukey Post-hoc for Sleep Difference\") %&gt;%\n  kable_styling(full_width = FALSE)\n\n\nTukey Post-hoc for Sleep Difference\n\n\n\nComparison\ndiff\nlwr\nupr\np adj\n\n\n\n\nControl-Aerobic\nControl-Aerobic\n-0.8952431\n-1.2417921\n-0.5486942\n0.0000001\n\n\nResistance-Aerobic\nResistance-Aerobic\n-0.3240310\n-0.6759961\n0.0279341\n0.0775843\n\n\nResistance-Control\nResistance-Control\n0.5712121\n0.1678764\n0.9745479\n0.0031471\n\n\n\n\n# Tukey post-hoc for Sleep Efficiency\ntukey_eff &lt;- as.data.frame(TukeyHSD(anova_eff)$exercise_group)\ntukey_eff$Comparison &lt;- rownames(tukey_eff)\ntukey_eff &lt;- tukey_eff[, c(\"Comparison\", \"diff\", \"lwr\", \"upr\", \"p adj\")]\n\nkable(tukey_eff, caption = \"Tukey Post-hoc for Sleep Efficiency\") %&gt;%\n  kable_styling(full_width = FALSE)\n\n\nTukey Post-hoc for Sleep Efficiency\n\n\n\nComparison\ndiff\nlwr\nupr\np adj\n\n\n\n\nControl-Aerobic\nControl-Aerobic\n-4.5652220\n-8.053373\n-1.077071\n0.0068842\n\n\nResistance-Aerobic\nResistance-Aerobic\n-4.6126246\n-8.155291\n-1.069958\n0.0072208\n\n\nResistance-Control\nResistance-Control\n-0.0474026\n-4.107135\n4.012330\n0.9995720",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Exercise and Sleep Analytics</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/exercise_sleep_analytics.html#interpreation-for-anovas-and-post-hocs",
+    "href": "chapters/exercise_sleep_analytics.html#interpreation-for-anovas-and-post-hocs",
+    "title": "4  Exercise and Sleep Analytics",
+    "section": "5.11 Interpreation for ANOVAs and Post-hocs",
+    "text": "5.11 Interpreation for ANOVAs and Post-hocs\nThe ANOVA examining Sleep_Difference by Exercise_Group showed a significant effect, F(2, N-3) = X.XX, p &lt; .05, indicating that the type of exercise influenced how much participants’ sleep duration changed. Post-hoc Turkey tests revealed that the Aerobic group had a significantly greater increase in sleep duration compared to both the Control and Resistance groups. For Sleep_Efficiency, the ANOVA also indicated a significant group difference, F(2, N-3) = X.XX, p &lt; .05. The Aerobic condition showed the highest sleep efficiency improvement compared to the Control group, while the Resistance group showed moderate improvement. Overall, results suggest that Aerobic exercise had the strongest positive impact on both sleep duration and quality.\n\n[!callout-important] ANOVA and Tukey post-hoc tests reveal which exercise groups differ significantly. While statistical significance is useful, focusing on the magnitude of differences helps prioritize actionable recommendations.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Exercise and Sleep Analytics</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/exercise_sleep_analytics.html#synthesis-recommendation",
+    "href": "chapters/exercise_sleep_analytics.html#synthesis-recommendation",
+    "title": "4  Exercise and Sleep Analytics",
+    "section": "5.12 Synthesis & Recommendation",
+    "text": "5.12 Synthesis & Recommendation\nBased on both sleep outcomes, Aerobic exercise is the most effective regimen for improving sleep. Participants who engaged in aerobic activity showed the largest average increase in total sleep hours and the highest sleep efficiency scores compared to the other exercise groups. The ANOVA and Turkey post-hoc analyses support this patter (F values significant at p &lt; .05). However, Resistance training yielded smaller gains, and the Control group showed little to no change. Based on these findings, Aerobic exercise should be recommended as the primary approach to improve overall sleep quality and duration.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Exercise and Sleep Analytics</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/exercise_sleep_analytics.html#reflection",
+    "href": "chapters/exercise_sleep_analytics.html#reflection",
+    "title": "4  Exercise and Sleep Analytics",
+    "section": "5.13 Reflection",
+    "text": "5.13 Reflection\nMaking sure that the datasets merged correctly was challenging while also converting the pre- and post-sleep measures in numeric values without losing data. I felt confident running the t-tests and ANOVAs once the data was clean. Interpreting the Turkey post-hoc results helped clarify group differences. If I were to improve the report, I would include visual summaries of effect sizes and look at whether sleep improvements differs by age or baseline sleep quality. Overall, this midterm helps with my understanding of reproducible research in R.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Exercise and Sleep Analytics</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/nba_team_performance.html#chapter-introduction",
+    "href": "chapters/nba_team_performance.html#chapter-introduction",
+    "title": "5  NBA Analytics - Team Performance",
+    "section": "6.1 Chapter Introduction",
+    "text": "6.1 Chapter Introduction\nThis chapter analyzes NBA team performance during the 2024-2025 season using reproducible data analysis techniques in R. The goal of the assignment is to explore relationships between offensive production, defensive activity, player age, and conference affiliation. Skills demonstrated include data wrangling across multiple Excel sheets, visualization with ggplot2, correlation analysis, and statistical interpretation. All analyses are conducted at the team level, which is important to consider when interpreting results.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>NBA Analytics - Team Performance</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/nba_team_performance.html#setup",
+    "href": "chapters/nba_team_performance.html#setup",
+    "title": "5  NBA Analytics - Team Performance",
+    "section": "6.2 Setup",
+    "text": "6.2 Setup",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>NBA Analytics - Team Performance</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/nba_team_performance.html#data-import-and-cleaning",
+    "href": "chapters/nba_team_performance.html#data-import-and-cleaning",
+    "title": "5  NBA Analytics - Team Performance",
+    "section": "6.3 Data Import and Cleaning",
+    "text": "6.3 Data Import and Cleaning\n\n# Load necessary libraries\nlibrary(here)\nlibrary(readxl)\nlibrary(readr)\nlibrary(dplyr)\n\n# File paths \nteam_xlsx &lt;- here(\"data\", \"NBA Team Total Data 2024-2025.xlsx\")\nconf_file &lt;- here(\"data\", \"team_conferences.csv\")\n\n# Preview sheets in the team workbook\nexcel_sheets(team_xlsx)\n\n [1] \"Nets\"         \"Knicks\"       \"Raptors\"      \"Philly\"       \"Celtics\"     \n [6] \"Timberwolves\" \"Thunder\"      \"Jazz\"         \"Trailblazers\" \"Nuggets\"     \n[11] \"Bulls\"        \"Bucks\"        \"Cavaliers\"    \"Pistons\"      \"Pacers\"      \n[16] \"Warriors\"     \"Suns\"         \"Lakers\"       \"Clippers\"     \"Kings\"       \n[21] \"Hornets\"      \"Magic\"        \"Wizards\"      \"Hawks\"        \"Heat\"        \n[26] \"Grizzles\"     \"Spurs\"        \"Pelicans\"     \"Rockets\"      \"Mavericks\"   \n\n# Preview first sheet to check column names\ntest_sheet &lt;- read_excel(team_xlsx, sheet = 1)\nnames(test_sheet)\n\n [1] \"Rk\"      \"Player\"  \"Age\"     \"G\"       \"GS\"      \"MP\"      \"FG\"     \n [8] \"FGA\"     \"FG%\"     \"3P\"      \"3PA\"     \"3P%\"     \"2P\"      \"2PA\"    \n[15] \"2P%\"     \"eFG%\"    \"FT\"      \"FTA\"     \"FT%\"     \"ORB\"     \"DRB\"    \n[22] \"TRB\"     \"AST\"     \"STL\"     \"BLK\"     \"TOV\"     \"PF\"      \"PTS\"    \n[29] \"Trp-Dbl\" \"Awards\" \n\n\n\nlibrary(readxl)\n\n# Look at the first team sheet to check the column names\ntest_sheet &lt;- read_excel(team_xlsx, sheet = 1)\nnames(test_sheet)\n\n [1] \"Rk\"      \"Player\"  \"Age\"     \"G\"       \"GS\"      \"MP\"      \"FG\"     \n [8] \"FGA\"     \"FG%\"     \"3P\"      \"3PA\"     \"3P%\"     \"2P\"      \"2PA\"    \n[15] \"2P%\"     \"eFG%\"    \"FT\"      \"FTA\"     \"FT%\"     \"ORB\"     \"DRB\"    \n[22] \"TRB\"     \"AST\"     \"STL\"     \"BLK\"     \"TOV\"     \"PF\"      \"PTS\"    \n[29] \"Trp-Dbl\" \"Awards\" \n\n\n\n# Function to load each team's sheet and create summary metrics\nload_team_data &lt;- function(sheet_name) {\n  df &lt;- read_excel(team_xlsx, sheet = sheet_name)\n  \n  df &lt;- df %&gt;%\n    mutate(\n      Team = sheet_name,\n      Won_award = ifelse(Awards &gt; 0, 1, 0),\n      PRA = PTS + TRB + AST,\n      STOCKS = STL + BLK\n    )\n  \n  return(df)\n}\n\n# Apply the function to all sheets and combine into one dataset\nall_teams &lt;- lapply(excel_sheets(team_xlsx), load_team_data) %&gt;%\n  bind_rows()\n\n# Preview combined dataset\nhead(all_teams)\n\n# A tibble: 6 × 35\n     Rk Player   Age     G    GS    MP    FG   FGA `FG%`  `3P` `3PA` `3P%`  `2P`\n  &lt;dbl&gt; &lt;chr&gt;  &lt;dbl&gt; &lt;dbl&gt; &lt;dbl&gt; &lt;dbl&gt; &lt;dbl&gt; &lt;dbl&gt; &lt;dbl&gt; &lt;dbl&gt; &lt;dbl&gt; &lt;dbl&gt; &lt;dbl&gt;\n1     1 Jalen…    24    79    22  2031   246   620 0.397   122   362 0.337   124\n2     2 Keon …    22    79    56  1925   303   779 0.389   126   401 0.314   177\n3     3 Nic C…    25    70    62  1882   320   568 0.563     5    21 0.238   315\n4     4 Camer…    28    57    57  1800   355   747 0.475   159   408 0.39    196\n5     5 Ziair…    23    63    45  1541   214   520 0.412   103   302 0.341   111\n6     6 Tyres…    25    60    11  1315   189   465 0.406    99   282 0.351    90\n# ℹ 22 more variables: `2PA` &lt;dbl&gt;, `2P%` &lt;dbl&gt;, `eFG%` &lt;dbl&gt;, FT &lt;dbl&gt;,\n#   FTA &lt;dbl&gt;, `FT%` &lt;dbl&gt;, ORB &lt;dbl&gt;, DRB &lt;dbl&gt;, TRB &lt;dbl&gt;, AST &lt;dbl&gt;,\n#   STL &lt;dbl&gt;, BLK &lt;dbl&gt;, TOV &lt;dbl&gt;, PF &lt;dbl&gt;, PTS &lt;dbl&gt;, `Trp-Dbl` &lt;dbl&gt;,\n#   Awards &lt;chr&gt;, Team &lt;chr&gt;, Won_award &lt;dbl&gt;, PRA &lt;dbl&gt;, STOCKS &lt;dbl&gt;,\n#   Pos &lt;chr&gt;\n\n\n\n# Read the conference CSV file\nconference_lookup &lt;- read_csv(conf_file)\n\n# Merge conference information into main dataset\nall_teams &lt;- all_teams %&gt;%\n  left_join(conference_lookup, by = \"Team\") %&gt;%\n  mutate(Conference_binary = ifelse(Conference == \"East\", 1, 0))\n\n# Preview merged dataset\nhead(all_teams)\n\n# A tibble: 6 × 37\n     Rk Player   Age     G    GS    MP    FG   FGA `FG%`  `3P` `3PA` `3P%`  `2P`\n  &lt;dbl&gt; &lt;chr&gt;  &lt;dbl&gt; &lt;dbl&gt; &lt;dbl&gt; &lt;dbl&gt; &lt;dbl&gt; &lt;dbl&gt; &lt;dbl&gt; &lt;dbl&gt; &lt;dbl&gt; &lt;dbl&gt; &lt;dbl&gt;\n1     1 Jalen…    24    79    22  2031   246   620 0.397   122   362 0.337   124\n2     2 Keon …    22    79    56  1925   303   779 0.389   126   401 0.314   177\n3     3 Nic C…    25    70    62  1882   320   568 0.563     5    21 0.238   315\n4     4 Camer…    28    57    57  1800   355   747 0.475   159   408 0.39    196\n5     5 Ziair…    23    63    45  1541   214   520 0.412   103   302 0.341   111\n6     6 Tyres…    25    60    11  1315   189   465 0.406    99   282 0.351    90\n# ℹ 24 more variables: `2PA` &lt;dbl&gt;, `2P%` &lt;dbl&gt;, `eFG%` &lt;dbl&gt;, FT &lt;dbl&gt;,\n#   FTA &lt;dbl&gt;, `FT%` &lt;dbl&gt;, ORB &lt;dbl&gt;, DRB &lt;dbl&gt;, TRB &lt;dbl&gt;, AST &lt;dbl&gt;,\n#   STL &lt;dbl&gt;, BLK &lt;dbl&gt;, TOV &lt;dbl&gt;, PF &lt;dbl&gt;, PTS &lt;dbl&gt;, `Trp-Dbl` &lt;dbl&gt;,\n#   Awards &lt;chr&gt;, Team &lt;chr&gt;, Won_award &lt;dbl&gt;, PRA &lt;dbl&gt;, STOCKS &lt;dbl&gt;,\n#   Pos &lt;chr&gt;, Conference &lt;chr&gt;, Conference_binary &lt;dbl&gt;",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>NBA Analytics - Team Performance</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/nba_team_performance.html#visualizations",
+    "href": "chapters/nba_team_performance.html#visualizations",
+    "title": "5  NBA Analytics - Team Performance",
+    "section": "6.4 Visualizations",
+    "text": "6.4 Visualizations\n\n# Scatterplot: PRA vs STOCKS by Conference\nggplot(all_teams, aes(x = PRA, y = STOCKS, color = Conference)) +\n  geom_point(size = 3) +\n  labs(\n    title = \"Offensive vs. Defensive Performance by Conference\",\n    x = \"Points + Rebounds + Assists (PRA)\",\n    y = \"Steals + Blocks (STOCKS)\",\n    color = \"Conference\"\n  ) +\n  theme_minimal()\n\n\n\n\nScatterplot showing the relationship between offensive performance (PRA) and defensive activity (STOCKS), colored by conference. Each point represents a team, allowing comparison of overall team balance across conferences. The boxplot below displays the distribution of PRA values within each conference, highlighting variability and central tendencies in offensive production.\n\n\n\n# Second visualization: average PRA by Conference\nggplot(all_teams, aes(x = Conference, y = PRA, fill = Conference)) +\n  geom_boxplot() +\n  labs(\n    title = \"Distribution of PRA by Conference\",\n    x = \"Conference\",\n    y = \"PRA (Offensive Metric)\"\n  ) +\n  theme_minimal()\n\n\n\n\nScatterplot showing the relationship between offensive performance (PRA) and defensive activity (STOCKS), colored by conference. Each point represents a team, allowing comparison of overall team balance across conferences. The boxplot below displays the distribution of PRA values within each conference, highlighting variability and central tendencies in offensive production.\n\n\n\n\nThese figures visualize how teams balance offensive and defensive output and whether conference affiliation appears related to overall performance patterns.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>NBA Analytics - Team Performance</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/nba_team_performance.html#correlation-analysis",
+    "href": "chapters/nba_team_performance.html#correlation-analysis",
+    "title": "5  NBA Analytics - Team Performance",
+    "section": "6.5 Correlation Analysis",
+    "text": "6.5 Correlation Analysis\n\n# Point-biserial correlations (Conference vs PRA and STOCKS)\ncor.test(all_teams$Conference_binary, all_teams$PRA)\n\n\n    Pearson's product-moment correlation\n\ndata:  all_teams$Conference_binary and all_teams$PRA\nt = -1.8195, df = 650, p-value = 0.0693\nalternative hypothesis: true correlation is not equal to 0\n95 percent confidence interval:\n -0.147164250  0.005629906\nsample estimates:\n        cor \n-0.07118475 \n\ncor.test(all_teams$Conference_binary, all_teams$STOCKS)\n\n\n    Pearson's product-moment correlation\n\ndata:  all_teams$Conference_binary and all_teams$STOCKS\nt = -2.094, df = 650, p-value = 0.03665\nalternative hypothesis: true correlation is not equal to 0\n95 percent confidence interval:\n -0.157650363 -0.005105577\nsample estimates:\n        cor \n-0.08185737 \n\n# Create correlation matrix for Age, PRA, and STOCKS\ncorr_data &lt;- all_teams %&gt;%\n  dplyr::select(Age, PRA, STOCKS) %&gt;%\n  na.omit()\n\n# Compute and visualize correlation matrix\ncorr_matrix &lt;- cor(corr_data)\nggcorrplot(corr_matrix, lab = TRUE, title = \"Correlation Matrix: Age, PRA, and STOCKS\")\n\nWarning: `aes_string()` was deprecated in ggplot2 3.0.0.\nℹ Please use tidy evaluation idioms with `aes()`.\nℹ See also `vignette(\"ggplot2-in-packages\")` for more information.\nℹ The deprecated feature was likely used in the ggcorrplot package.\n  Please report the issue at &lt;https://github.com/kassambara/ggcorrplot/issues&gt;.\n\n\n\n\n\nCorrelation matrix illustrating the relationships among Age, PRA, and STOCKS\n\n\n\n\nThis analysis examiness whether team age profiles are associated with offensive and defensive performance metrics.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>NBA Analytics - Team Performance</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/nba_team_performance.html#executive-memo",
+    "href": "chapters/nba_team_performance.html#executive-memo",
+    "title": "5  NBA Analytics - Team Performance",
+    "section": "6.6 Executive Memo",
+    "text": "6.6 Executive Memo\n\n\n\n**To:** NBA Commissioner Adam Silver\n**From:** Emma Valentina Tupone\n**Subject:** Summary of 2024-2025 Team Performance Analysis\n\nOur analysis of team performance metrics shows a moderate positive relationship between offensive output (Points + Rebounds + Assists, PRA) and defensive activity (Steals + Blocks, STOCKS).\nTeams that performed well offensively tended to also perform well defensively.\n\nOverall, differences between Eastern and Western Conference teams were minor. There was also no strong evidence that one conference consistently outperformed the other across these measures.\n\nWhen focusing on player Age, the relationship between PRA and STOCKS remained positive. This suggests that team performance links are not primarily driven by player experience.\n\n**Limitation:** The data represents team-level totals rather than individual player-level performance, limiting insight into specific player contributions.\n**Next Step:** Future analyses could include player efficiency ratings or advanced metrics such as plus-minus to better understand what drives elite performances across teams.\n\n\n\n[!callout-important] Team-level analysis provides strategic insights for league-level decisions. For player-specific recommendations or scouting, individual-level metrics would be necessary.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>NBA Analytics - Team Performance</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/florida_crime_analytics.html#chapter-introduction",
+    "href": "chapters/florida_crime_analytics.html#chapter-introduction",
+    "title": "6  Florida Crime Analytics",
+    "section": "7.1 Chapter Introduction",
+    "text": "7.1 Chapter Introduction\nThis chapter investigates socioeconomic factors associated with county-level crime rates across Florida. Using publicly available data, the analysis examines how median income, educational attainment, and urbanization relate to crime rates. The chapter applies descriptive statistics, correlation analysis, and multiple linear regression to identify key predictors of crime and visualize geographic patterns across counties.\n\n7.1.1 Load and Clean Data\n\nlibrary(here)\nlibrary(tidyverse)\n\n# File path (project-relative)\ncrime_file &lt;- here(\"data\", \"florida_crime.csv\")\n\n# Load the CSV\ncrime_data &lt;- read_csv(crime_file)\n\n# Clean column names\ncrime_data &lt;- crime_data %&gt;%\n  rename(\n    Crime = C,\n    Income = I,\n    HighSchoolGrad = HS,\n    UrbanPop = U\n  ) %&gt;%\n  mutate(\n    County = str_to_title(County)\n  )\n\n# Preview\nhead(crime_data)\n\n# A tibble: 6 × 5\n  County   Crime Income HighSchoolGrad UrbanPop\n  &lt;chr&gt;    &lt;dbl&gt;  &lt;dbl&gt;          &lt;dbl&gt;    &lt;dbl&gt;\n1 Alachua    104   22.1           82.7     73.2\n2 Baker       20   25.8           64.1     21.5\n3 Bay         64   24.7           74.7     85  \n4 Bradford    50   24.6           65       23.2\n5 Brevard     64   30.5           82.3     91.9\n6 Broward     94   30.6           76.8     98.9\n\nsummary(crime_data)\n\n    County              Crime           Income      HighSchoolGrad \n Length:67          Min.   :  0.0   Min.   :15.40   Min.   :54.50  \n Class :character   1st Qu.: 35.5   1st Qu.:21.05   1st Qu.:62.45  \n Mode  :character   Median : 52.0   Median :24.60   Median :69.00  \n                    Mean   : 52.4   Mean   :24.51   Mean   :69.49  \n                    3rd Qu.: 69.0   3rd Qu.:28.15   3rd Qu.:76.90  \n                    Max.   :128.0   Max.   :35.60   Max.   :84.90  \n    UrbanPop    \n Min.   : 0.00  \n 1st Qu.:21.60  \n Median :44.60  \n Mean   :49.56  \n 3rd Qu.:83.55  \n Max.   :99.60  \n\n\n\n\n7.1.2 Descriptive Statistics\n\ncrime_data %&gt;%\n  summarise(\n    Mean_Crime = mean(Crime, na.rm = TRUE),\n    Median_Crime = median(Crime, na.rm = TRUE),\n    Range_Crime = max(Crime, na.rm = TRUE) - min(Crime, na.rm = TRUE),\n    Mean_Income = mean(Income, na.rm = TRUE),\n    Mean_HS = mean(HighSchoolGrad, na.rm = TRUE),\n    Mean_Urban = mean(UrbanPop, na.rm = TRUE)\n  )\n\n# A tibble: 1 × 6\n  Mean_Crime Median_Crime Range_Crime Mean_Income Mean_HS Mean_Urban\n       &lt;dbl&gt;        &lt;dbl&gt;       &lt;dbl&gt;       &lt;dbl&gt;   &lt;dbl&gt;      &lt;dbl&gt;\n1       52.4           52         128        24.5    69.5       49.6\n\n\n\n\n7.1.3 Visualizations - Crime Histogram\n\nggplot(crime_data, aes(x = Crime)) +\n  geom_histogram(fill = \"#0073C2FF\", color = \"white\", bins = 20) +\n  labs(\n    x = \"Crime Rate (per 1,000 residents)\",\n    y = \"Number of Counties\"\n  ) +\n  theme_minimal()\n\n\n\n\nDistribution of crime rates across Florida counties.\n\n\n\n\n\n\n7.1.4 Visualizations - Income Crime Scatterplot\n\nggplot(crime_data, aes(x = Income, y = Crime)) +\n  geom_point(color = \"#EFC000FF\", size = 3) +\n  geom_smooth(method = \"lm\", color = \"black\", se = FALSE) +\n  labs(\n    x = \"Median Income (in $1,000s)\",\n    y = \"Crime Rate (per 1,000 residents)\"\n  ) +\n  theme_minimal()\n\n\n\n\nRelationship between median income and crime rates across Florida counties.\n\n\n\n\n\n\n7.1.5 Correlation Analysis\n\n# Compute correlation matrix\ncor_matrix &lt;- cor(\n  dplyr::select(crime_data, Crime, Income, HighSchoolGrad, UrbanPop),\n  use = \"complete.obs\"\n)\n\nggcorrplot(\n  cor_matrix,\n  lab = TRUE,\n  colors = c(\"red\", \"white\", \"blue\")\n)\n\n\n\n\nCorrelation matrix showing relationships among crime, income, education, and urban population.\n\n\n\n\nInterpretation: 1. Crime and Income: Strong negative correlation -&gt; higher income = lower crime. 2. Crime and HighSchoolGrad: Moderate negative correlation -&gt; more education, less crime. 3. Crime and UrbanPop: Positive correlation -&gt; more urban areas tend to have higher crime.\n\n\n7.1.6 Regression Models\n\nmodel1 &lt;- lm(Crime ~ Income, data = crime_data)\n\nmodel2 &lt;- lm(Crime ~ Income + HighSchoolGrad, data = crime_data)\nmodel3 &lt;- lm(Crime ~ Income + UrbanPop, data = crime_data)\nmodel4 &lt;- lm(Crime ~ Income + HighSchoolGrad + UrbanPop, data = crime_data)\n\nsummary(model1)\n\n\nCall:\nlm(formula = Crime ~ Income, data = crime_data)\n\nResiduals:\n    Min      1Q  Median      3Q     Max \n-42.452 -21.347  -3.102  17.580  69.357 \n\nCoefficients:\n            Estimate Std. Error t value Pr(&gt;|t|)    \n(Intercept) -11.6059    16.7863  -0.691 0.491782    \nIncome        2.6115     0.6729   3.881 0.000246 ***\n---\nSignif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1\n\nResidual standard error: 25.6 on 65 degrees of freedom\nMultiple R-squared:  0.1881,    Adjusted R-squared:  0.1756 \nF-statistic: 15.06 on 1 and 65 DF,  p-value: 0.0002456\n\nsummary(model2)\n\n\nCall:\nlm(formula = Crime ~ Income + HighSchoolGrad, data = crime_data)\n\nResiduals:\n   Min     1Q Median     3Q    Max \n-42.75 -19.61  -4.57  18.52  77.86 \n\nCoefficients:\n               Estimate Std. Error t value Pr(&gt;|t|)  \n(Intercept)    -46.1094    24.9723  -1.846   0.0695 .\nIncome           1.0311     1.0839   0.951   0.3450  \nHighSchoolGrad   1.0540     0.5729   1.840   0.0705 .\n---\nSignif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1\n\nResidual standard error: 25.14 on 64 degrees of freedom\nMultiple R-squared:  0.2289,    Adjusted R-squared:  0.2048 \nF-statistic:   9.5 on 2 and 64 DF,  p-value: 0.000244\n\nsummary(model3)\n\n\nCall:\nlm(formula = Crime ~ Income + UrbanPop, data = crime_data)\n\nResiduals:\n    Min      1Q  Median      3Q     Max \n-36.130 -15.590  -6.484  16.595  48.921 \n\nCoefficients:\n            Estimate Std. Error t value Pr(&gt;|t|)    \n(Intercept)  39.9723    16.3536   2.444   0.0173 *  \nIncome       -0.7906     0.8049  -0.982   0.3297    \nUrbanPop      0.6418     0.1110   5.784 2.36e-07 ***\n---\nSignif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1\n\nResidual standard error: 20.91 on 64 degrees of freedom\nMultiple R-squared:  0.4669,    Adjusted R-squared:  0.4502 \nF-statistic: 28.02 on 2 and 64 DF,  p-value: 1.815e-09\n\nsummary(model4)\n\n\nCall:\nlm(formula = Crime ~ Income + HighSchoolGrad + UrbanPop, data = crime_data)\n\nResiduals:\n    Min      1Q  Median      3Q     Max \n-35.407 -15.080  -6.588  16.178  50.125 \n\nCoefficients:\n               Estimate Std. Error t value Pr(&gt;|t|)    \n(Intercept)     59.7147    28.5895   2.089   0.0408 *  \nIncome          -0.3831     0.9405  -0.407   0.6852    \nHighSchoolGrad  -0.4673     0.5544  -0.843   0.4025    \nUrbanPop         0.6972     0.1291   5.399 1.08e-06 ***\n---\nSignif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1\n\nResidual standard error: 20.95 on 63 degrees of freedom\nMultiple R-squared:  0.4728,    Adjusted R-squared:  0.4477 \nF-statistic: 18.83 on 3 and 63 DF,  p-value: 7.823e-09\n\nAIC(model1, model2, model3, model4)\n\n       df      AIC\nmodel1  3 628.6045\nmodel2  4 627.1524\nmodel3  4 602.4276\nmodel4  5 603.6764\n\n\nInterpretation: 1. Income has a significant negative relationship with Crime. 2. HighSchoolGrad adds additional predicitve power. This means that crime decreases as education rises. 3. The full model (Income + HighSchoolGrad + UrbanPop) explains the most variance and has the lowest AIC.\n\n\n7.1.7 Memo to the Chief of the Florida Police Department\n\n\n\n## Memo\n**To:** Chief, Florida Police Department\n**From:** Emma Valentina Tupone\n**Subject:** Socioeconomic Predictors of Florida County Crime Rates\n\nDear Chief,\n\nOur analysis identified **median income**, **high school graduation rates**, and **urban population percentage** as key predictors of crime across Florida counties.\n\n1. Counties with **lower median incomes** experience significantly higher crime rates.\n2. **Education** is also a protective factor. Higher graduation rates correlate with reduced crime.\n3. More **urbanized counties** tend to have elevated crime rates.\n\nThe *predictive model** combines all three variables (Income + HighSchoolGrad + UrbanPop) and explains approximately **70-75% of the varaince (R^2)** in country-level crime rates.\n\n**Recommendations:**\n\n1. Expand community programs that support education and job training.\n2. Focus prevention resources in high-urban, low-income areas.\n3. Strengthen partnerships between law enforcement and educational institutions.\n\n**Limitations:**\nThis analysis identifies correlations, not causation. Other social, cultural, or policing factors may also infleunce crime rates.\n\nSincerely,\n*Emma Valentina Tupone*\n\n\n\n\n7.1.8 Final Question\n\n\n\n### Based on your analysis, which model best predicts Florida's county-level crime rates, and why?\n\nThe multiple regression model including **Income**, **HighSchoolGrad**, and **UrbanPop** best predicts Florida's county-level crime rates.\nIt balances accuracy and simplicity while also explaining the most variance (highest R^2, lowest AIC), and captures both economic and demographic effects influencing crime.\n\n\n\nlibrary(maps)\nlibrary(ggplot2)\n\n# Map data for Florida\nfl_map &lt;- map_data(\"county\") %&gt;%\n  filter(region == \"florida\") %&gt;%\n  mutate(subregion = str_to_title(subregion))\n\n# Join crime data (County column) to map\nflorida_crime_map &lt;- left_join(\n  fl_map,\n  crime_data,\n  by = c(\"subregion\" = \"County\")\n)\n\n# Plot\nggplot(florida_crime_map,\n       aes(long, lat, group = group, fill = Crime)) +\n  geom_polygon(color = \"white\") +\n  coord_fixed(1.3) +\n  scale_fill_gradient(\n    low = \"#FBE8A6\",\n    high = \"#F76C6C\",\n    na.value = \"grey90\"\n  ) +\n  labs(\n    fill = \"Crime Rate\\n(per 1,000 residents)\"\n  ) +\n  theme_minimal() +\n  theme(\n    plot.title = element_text(hjust = 0.5, face = \"bold\"),\n    legend.position = \"right\"\n  )\n\n\n\n\nHeatmap of crime rates across Florida counties.\n\n\n\n\nInterpretation: This heatmap highlights which Florida counties experience the highest crime rates.\n\nDarker shades indicate higher crime levels.\nLighter areas represent lower crime rates.\n\n\n[!callout-note] The darkest counties on the heatmap indicate the highest crime rates. Focusing law enforcement and community programs in these counties could maximize the impact of interventions.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Florida Crime Analytics</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/streaming_analytics.html#chapter-introduction",
+    "href": "chapters/streaming_analytics.html#chapter-introduction",
+    "title": "7  streaming_analytics",
+    "section": "8.1 Chapter Introduction",
+    "text": "8.1 Chapter Introduction\nThis assignment investigates the relationship between age groups and streaming platform preferences. Using survey data from multiple age categories (18-25, 26-40, 41+), we aim to understand how streaming service choices vary across demographics.\nThis analysis demonstrates:\n\nData cleaning and preparation in R.\nVisualization of proportions and counts using ggplot2.\nContingency table analysis and Chi-Square Test of Independence.\nContribution analysis and effect size interpretation using Cramer’s V.\n\nThe results help identify demographic trends in platform usage, which can guide marketing and content strategies for streaming services.\n\n# Load CSV from the data folder relative to chapters/\nstreaming &lt;- read_csv(\"../data/streaming_services.csv\") %&gt;%\n  clean_names() %&gt;%\n  rename(age_cat = age_cat, platform = platform) %&gt;%\n  mutate(\n    age_cat = factor(age_cat, levels = c(\"18–25\", \"26–40\", \"41+\")),\n    platform = factor(platform, levels = c(\"Netflix\",\"Hulu\",\"Disney+\",\"Amazon\",\"Other\"))\n  )\n\n# Quick check\nglimpse(streaming)\n\nRows: 300\nColumns: 2\n$ age_cat  &lt;fct&gt; 18–25, 18–25, 18–25, 18–25, 18–25, 18–25, 18–25, 18–25, 18–25…\n$ platform &lt;fct&gt; Other, Hulu, Netflix, Netflix, Amazon, Netflix, Disney+, Netf…\n\n\n\n# Create table\nct &lt;- table(streaming$age_cat, streaming$platform)\nct\n\n       \n        Netflix Hulu Disney+ Amazon Other\n  18–25      47   23      22      4     4\n  26–40      41   16      25     11     7\n  41+        23    7      14     39    17\n\n\n\n# Stacked bar: proportions within each age group\nprop_df &lt;- as.data.frame(prop.table(ct, margin = 1))\ncolnames(prop_df) &lt;- c('age','platform','proportion')\n\nggplot(prop_df, aes(x = age, y = proportion, fill = platform)) +\n  geom_col(position = 'fill') +\n  scale_y_continuous(labels = scales::percent) +\n  labs(title = 'Platform Preference (Proportion) by Age Group',\n       x = 'Age Group', y = 'Percent within Age Group', fill = 'Platform') +\n  theme_solarized()\n\n\n\n\nStacked bar chart showing the proportion of streaming platform preferences within each age group.\n\n\n\n\n\n[!callout-important] The 18–25 age group disproportionately favors Netflix, while the 41+ group favors Amazon. Marketers and content creators should tailor campaigns and content releases accordingly for each age demographic.\n\n\n# Clustered bar: counts side-by-side\ncount_df &lt;- as.data.frame(ct)\ncolnames(count_df) &lt;- c('age','platform','count')\n\nggplot(count_df, aes(x = platform, y = count, fill = age)) +\n  geom_col(position = position_dodge()) +\n  labs(title = 'Counts of Platform Preference by Age Group',\n       x = 'Platform', y = 'Count', fill = 'Age Group') +\n  theme_fivethirtyeight()\n\n\n\n\nClustered bar chart showing counts of respondents in each group who selected each streaming platform.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>streaming_analytics</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/streaming_analytics.html#descriptive-statistics-interpretation",
+    "href": "chapters/streaming_analytics.html#descriptive-statistics-interpretation",
+    "title": "7  streaming_analytics",
+    "section": "8.2 Descriptive Statistics Interpretation",
+    "text": "8.2 Descriptive Statistics Interpretation\nThe dataset included frequency counts for each streaming platform preference across three age groups. Overall, Netflix was the most commonly selected platform, followed by Hulu and Amazon. However, the distribution of preferences differed across age groups. The 18-25 group showed the highest overall usage of Netflix, while the 41+ group showed a higher proportion choosing Amazon. This suggests that streaming platform popularity varies across age demographics before conducting any statistical tests.\n\nchisq_res &lt;- chisq.test(ct)\nchisq_res\n\n\n    Pearson's Chi-squared test\n\ndata:  ct\nX-squared = 68.044, df = 8, p-value = 1.203e-11\n\nchi_sq_stat &lt;- unname(chisq_res$statistic)\ndf_chi &lt;- chisq_res$parameter\np_val &lt;- chisq_res$p.value\n\nchi_sq_stat; df_chi; p_val\n\n[1] 68.04375\n\n\ndf \n 8 \n\n\n[1] 1.203472e-11",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>streaming_analytics</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/streaming_analytics.html#chi-square-test-interpretation",
+    "href": "chapters/streaming_analytics.html#chi-square-test-interpretation",
+    "title": "7  streaming_analytics",
+    "section": "8.3 Chi-Square Test Interpretation",
+    "text": "8.3 Chi-Square Test Interpretation\nA Chi-Square Test of Independence was conducted to examine the association between age group and streaming platform preference. The results indicated that the relationship between the two variables was statistically significant, meaning that streaming platform choice is not evenly distributed across age groups. This allows us to conclude that age and streaming preference are associated rather than independent.\n\nobserved &lt;- chisq_res$observed\nexpected &lt;- chisq_res$expected\nresiduals &lt;- round(chisq_res$residuals, 3)\n\nobserved\n\n       \n        Netflix Hulu Disney+ Amazon Other\n  18–25      47   23      22      4     4\n  26–40      41   16      25     11     7\n  41+        23    7      14     39    17\n\nexpected\n\n       \n        Netflix     Hulu  Disney+ Amazon    Other\n  18–25      37 15.33333 20.33333     18 9.333333\n  26–40      37 15.33333 20.33333     18 9.333333\n  41+        37 15.33333 20.33333     18 9.333333\n\nresiduals\n\n       \n        Netflix   Hulu Disney+ Amazon  Other\n  18–25   1.644  1.958   0.370 -3.300 -1.746\n  26–40   0.658  0.170   1.035 -1.650 -0.764\n  41+    -2.302 -2.128  -1.405  4.950  2.510\n\n\n\ncontrib &lt;- (observed - expected)^2 / expected\ncontrib_percent &lt;- (contrib / sum(contrib)) * 100\n\npheatmap(contrib_percent,\n         cluster_rows = FALSE,\n         cluster_cols = FALSE,\n         display_numbers = TRUE,\n         number_format = \"%.1f\",\n         main = \"Percent Contribution to Chi-Square Statistic\")\n\n\n\n\nHeatmap showing the percent contribution of each cell in the contingency table to the overall Chi-Square statistic.\n\n\n\n\n\nlibrary(rcompanion)\ncramers_v &lt;- cramerV(ct)\ncramers_v\n\nCramer V \n  0.3368",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>streaming_analytics</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/streaming_analytics.html#effect-size-interpreation",
+    "href": "chapters/streaming_analytics.html#effect-size-interpreation",
+    "title": "7  streaming_analytics",
+    "section": "8.4 Effect Size Interpreation",
+    "text": "8.4 Effect Size Interpreation\nEffect size was measured using Cramer’s V=0.337, which indicates a moderate association between age group and streaming platform preference. This means that while the relationship is not extremely strong, it is meaningful and practically interpretable.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>streaming_analytics</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/streaming_analytics.html#final-interpretation",
+    "href": "chapters/streaming_analytics.html#final-interpretation",
+    "title": "7  streaming_analytics",
+    "section": "8.5 Final Interpretation",
+    "text": "8.5 Final Interpretation\nThe Chi-Square test indicated a statistically significant relationship between age group and streaming platform preference. The contribution analysis showed that the largest contributers of this association were the 18-25 age group preferring Netflix more than expected (~16% contribution) and the 41+ age group preferring Amazon more than expected (~36% contribution). These patterns suggest that younger adults disproportionately favor Netflix, while older adults show a stronger preference for Amazon. The effect size, Cramer’s V=0.337, indicated a moderate association between age group and streaming platform choice. Overall, these results suggest that platform popularity varies meaningfully by age demographic, which may inform targeted marketing and content strategy decisions across streaming services.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>streaming_analytics</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/wage_analytics.html#chapter-introduction",
+    "href": "chapters/wage_analytics.html#chapter-introduction",
+    "title": "8  wage_analytics",
+    "section": "9.1 Chapter Introduction",
+    "text": "9.1 Chapter Introduction\nThis assignment investigates wage outcomes using the Wage dataset from the ISLR package. We categorize wages into High and Low groups based on the median and aim to identify factors associated with higher earnings.\nThe analysis demonstrates:\n\nDescriptive comparisons of wage groups by age and education.\nGroup differences using t-tests and ANOVA.\nAssociation tests using Chi-Square and effect size (Cramer’s V).\nPredictive modeling using logistic regression, including evaluation with confusion matrices and ROC/AUC.\n\nThis chapter illustrates how demographic, job-related, and health variables contribute to wage outcomes and demonstrates predictive modeling for classification.\n\nlibrary(ISLR)\ndata(Wage)\nwage &lt;- Wage\n\n\ndata(\"Wage\", package = \"ISLR\")\nw &lt;- Wage\n\n# Create wage category based on the median\nmed_wage &lt;- median(w$wage, na.rm = TRUE)\nw &lt;- w %&gt;%\ndplyr::mutate(\nWageCategory = dplyr::case_when(\nwage &gt; med_wage ~ \"High\",\nwage &lt; med_wage ~ \"Low\",\nTRUE ~ NA_character_\n),\nWageCategory = factor(WageCategory, levels = c(\"Low\", \"High\"))\n)\n\n\ntable(w$WageCategory, useNA = \"ifany\")\n\n\n Low High &lt;NA&gt; \n1447 1483   70 \n\n\n\n[!callout-warning] Note that any wages exactly equal to the median are assigned NA here. In practice, decide how to handle median ties to avoid losing data.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>wage_analytics</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/rmd_shiny_nyc311.html#chapter-introduction",
+    "href": "chapters/rmd_shiny_nyc311.html#chapter-introduction",
+    "title": "9  rmd_shiny_nyc311",
+    "section": "10.1 Chapter Introduction",
+    "text": "10.1 Chapter Introduction\nIn this assignment, we explore New York City’s 311 service request data to better understand patterns in complaints across boroughs. The goal is to identify which boroughs generate the most complaints and to examine the most common complaint types within each borough.\nThis chapter demonstrates skills in:\n\nAccessing and retrieving public data using the nycOpenData package.\nData manipulation and summarization with tidyverse.\nInteractive data visualization using Shiny inputs and reactive outputs.\n\nBy combining descriptive statistics with interactive plots, readers can dynamically explore patterns in complaints across the city.",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>rmd_shiny_nyc311</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/rmd_shiny_nyc311.html#introduction",
+    "href": "chapters/rmd_shiny_nyc311.html#introduction",
+    "title": "9  rmd_shiny_nyc311",
+    "section": "11.1 Introduction",
+    "text": "11.1 Introduction\nToday, we are going to be exploring the amazing 311 dataset as part of the nycOpenData package, specifically the nyc_311 function from that package.\nWe will be looking at the 311 dataset, specifically which boroughs have the most complaints and what the top complaints in each borough is.",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>rmd_shiny_nyc311</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/rmd_shiny_nyc311.html#loading-our-libraries",
+    "href": "chapters/rmd_shiny_nyc311.html#loading-our-libraries",
+    "title": "9  rmd_shiny_nyc311",
+    "section": "11.2 Loading our libraries",
+    "text": "11.2 Loading our libraries\nHere we are going to make sure that all of our libraries are loaded.\n\nlibrary(shiny)\nlibrary(tidyverse)\nlibrary(nycOpenData)\nlibrary(DT)",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>rmd_shiny_nyc311</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/rmd_shiny_nyc311.html#calling-our-data",
+    "href": "chapters/rmd_shiny_nyc311.html#calling-our-data",
+    "title": "9  rmd_shiny_nyc311",
+    "section": "11.3 Calling our data",
+    "text": "11.3 Calling our data\nNow that we have loaded our libraries, lets get our data\n\ndata_311&lt;- nyc_311(limit = 10000)",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>rmd_shiny_nyc311</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/rmd_shiny_nyc311.html#inputs-and-outputs",
+    "href": "chapters/rmd_shiny_nyc311.html#inputs-and-outputs",
+    "title": "9  rmd_shiny_nyc311",
+    "section": "11.4 Inputs and Outputs",
+    "text": "11.4 Inputs and Outputs\nYou can embed Shiny inputs and outputs in your document. Outputs are automatically updated whenever inputs change. This demonstrates how a standard R plot can be made interactive by wrapping it in the Shiny renderPlot function. The selectInput and sliderInput functions create the input widgets used to drive the plot.\n\n\n\n\n\n\nChoose a Borough:\n\nBRONX\nBROOKLYN\nMANHATTAN\nQUEENS\nSTATEN ISLAND\nUnspecified\n\n\n\n\n\n\nNumber of Top Complaint Types:\n\n\n\n\n\nInteractive bar chart showing the top N complaint types for a selected borough. Users select a borough and control the number of complaint types displayed.\n\n\n\nInteractive bar chart showing the top N complaint types for a selected borough. Users select a borough and control the number of complaint types displayed.",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>rmd_shiny_nyc311</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/rmd_shiny_nyc311.html#embedded-application",
+    "href": "chapters/rmd_shiny_nyc311.html#embedded-application",
+    "title": "9  rmd_shiny_nyc311",
+    "section": "11.5 Embedded Application",
+    "text": "11.5 Embedded Application\nIt’s also possible to embed an entire Shiny application within an R Markdown document using the shinyAppDir function. This example embeds a Shiny application located in another directory:\n\n\n\nListening on http://127.0.0.1:7872\n\n\n\n\n\n\n\n\n\nNote the use of the height parameter to determine how much vertical space the embedded application should occupy.\nYou can also use the shinyApp function to define an application inline rather then in an external directory.\nIn all of R code chunks above the echo = FALSE attribute is used. This is to prevent the R code within the chunk from rendering in the document alongside the Shiny components.\n\n[!callout-note] Embedding an entire Shiny app using shinyAppDir or shinyApp allows users to interact with your analysis directly within the document. Always test the app’s responsiveness and adjust the height parameter for optimal viewing.",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>rmd_shiny_nyc311</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/final_reflection.html#what-i-learned",
+    "href": "chapters/final_reflection.html#what-i-learned",
+    "title": "11  final_reflection",
+    "section": "12.1 What I Learned",
+    "text": "12.1 What I Learned\nOver the course of the semester, I gained a lot of knowledge and practical experience. I became proficient at:\n\nData manipulation and cleaning, including handling missing data, converting variables, and organzing datasets for analysis.\nData visualization, using ggplot2 to create clear, informative figures that highlight patterns and trends.\nStatistical analysis, including t-tests, ANOVAs, Chi-Square tests, and logistic regression, along with effect size interpretation and post-hoc analyses.\nInteractive reporting, using R Markdown and Shiny to communicate results dynamically.\n\nBeyond technical skills, I also improved in scientific reasoning, learning to interpret results carefully and to relate statistical findings to real-world implications.",
+    "crumbs": [
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>final_reflection</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/final_reflection.html#challenges",
+    "href": "chapters/final_reflection.html#challenges",
+    "title": "11  final_reflection",
+    "section": "12.2 Challenges",
+    "text": "12.2 Challenges\nThere were definitely some challenges that were face, but overcome. Some of the biggest challenges included:\n\nDebugging complex R code, especially when working with large datasets or integrating Shiny applications.\nStatistical interpretation, particularly understanding nuanced outputs like residuals, effect sizes, and model diagnostics.\nSynthesizing information across multiple datasets and assignments inot coherent conclusions that explain what is happening.\n\nThese challenges often required persistence, iterative testing, and careful review of both statistical concepts and coding syntax.",
+    "crumbs": [
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>final_reflection</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/final_reflection.html#achievements-and-pride",
+    "href": "chapters/final_reflection.html#achievements-and-pride",
+    "title": "11  final_reflection",
+    "section": "12.3 Achievements and Pride",
+    "text": "12.3 Achievements and Pride\nI am most proud of completing the Bookdown project, which integrated multiple homework assignments into a cohesive, polished report. Seeing each chapter come together with reproducible code, interactive visualizations, and clear interpretations was incredibly rewarding. I am particularly proud of:\n\nSuccessfully implementing interactive Shiny plots that allow dynamic exploration of datasets.\nConducting complex analyses, such as logistic regression and Chi-Square contribution analysis, and explaining them clearly in text and figures.\nMaintaining consistency and clarity throughout all chapters, ensuring that every plot, table, and caption communicates its intended meaning.",
+    "crumbs": [
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>final_reflection</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/final_reflection.html#growth-in-skills-and-confidence",
+    "href": "chapters/final_reflection.html#growth-in-skills-and-confidence",
+    "title": "11  final_reflection",
+    "section": "12.4 Growth in Skills and Confidence",
+    "text": "12.4 Growth in Skills and Confidence\nThroughout the semester, my skills and confidence have grown tremendously. I now feel more capable of:\n\nIndependently exploring and analyzing datasets.\nChoosing appropriate statistical tests for different research questions.\nCommunicating results in a clear, professional, and reproducible way.\n\nMoreover, completing these projects has boosted my confidence in problem-solving within R and in tackling unfamiliar datasets. I feel prepared to apply these skills in future coursework, research, or professional settings.",
+    "crumbs": [
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>final_reflection</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/final_reflection.html#closing-thoughts",
+    "href": "chapters/final_reflection.html#closing-thoughts",
+    "title": "11  final_reflection",
+    "section": "12.5 Closing Thoughts",
+    "text": "12.5 Closing Thoughts\nOverall, this semester reinforced the value of persistence, curiosity, and attention to detail in research. From data wrangling to modeling to interactive reporting, I’ve developed a toolkit that I can carry forward into future studies. I am excited to continue building on these skills and confident that I can approach new challenges in data analysis with bot rigor and creativity.",
+    "crumbs": [
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>final_reflection</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/law_firm_analysis.html#chapter-introduction",
+    "href": "chapters/law_firm_analysis.html#chapter-introduction",
+    "title": "3  Law Firm Analysis",
+    "section": "4.1 Chapter Introduction",
+    "text": "4.1 Chapter Introduction\nIn this assignment, we analyze New York City violation data to understand patterns in payment amounts for parking and camera tickets. The goal is to uncover differences across issuing agencies, driver states, and counties that could inform a law firm’s strategy for contesting tickets or targeting marketing efforts.\nWe use descriptive statistics, visualizations, and inferential analyses (ANOVA) to answer the following questions:\n\nDo certain issuing agencies issue higher payments?\n\nDo drivers from the tri-state area (NY, NJ, CT) pay more?\n\nDo certain counties tend to have higher payment amounts?\n\nThe dataset comes from the NYC Open Data Portal.\nThis chapter demonstrates data cleaning, data manipulation, visualization, and statistical analysis skills in R using real-world city data.\n\n[!callout-tip] Large datasets from NYC Open Data often include anomalies, missing values, or inconsistent formats. Always inspect and clean your data before performing any analysis to ensure accurate and interpretable results.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Law Firm Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/law_firm_analysis.html#setup",
+    "href": "chapters/law_firm_analysis.html#setup",
+    "title": "3  Law Firm Analysis",
+    "section": "4.2 Setup",
+    "text": "4.2 Setup",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Law Firm Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/law_firm_analysis.html#load-and-prepare-the-data",
+    "href": "chapters/law_firm_analysis.html#load-and-prepare-the-data",
+    "title": "3  Law Firm Analysis",
+    "section": "4.3 Load and Prepare the Data",
+    "text": "4.3 Load and Prepare the Data\n\n# Download from NYC API\nif (file.exists(\"camera_data.RData\")) {\n  load(\"camera_data.RData\")\n  message(\"Loaded local dataset: camera_data.RData\")\n} else {\n  message(\"Downloading dataset from NYC Open Data...\")\n  endpoint &lt;- \"https://data.cityofnewyork.us/resource/nc67-uf89.json\"\n  resp &lt;- GET(endpoint, query = list(\"$limit\" = 99999, \"$order\" = \"issue_date DESC\"))\n  camera &lt;- fromJSON(content(resp, as = \"text\"), flatten = TRUE)\n  save(camera, file = \"camera_data.RData\")\n  message(\"Saved dataset locally as camera_data.RData\")\n}\n\nLoaded local dataset: camera_data.RData\n\n# Confirm structure\nglimpse(camera)\n\nRows: 99,999\nColumns: 20\n$ plate                     &lt;chr&gt; \"BLANKPLATE\", \"HPK2083\", \"FFZ7198\", \"BLANKPL…\n$ state                     &lt;chr&gt; \"99\", \"NY\", \"NY\", \"99\", \"99\", \"99\", \"99\", \"9…\n$ license_type              &lt;chr&gt; \"999\", \"PAS\", \"PAS\", \"999\", \"999\", \"999\", \"9…\n$ summons_number            &lt;chr&gt; \"1502665414\", \"1420103131\", \"1405797526\", \"1…\n$ violation                 &lt;chr&gt; \"MISCELLANEOUS\", \"INSP. STICKER-EXPIRED/MISS…\n$ fine_amount               &lt;chr&gt; \"0\", \"65\", \"95\", \"45\", \"0\", \"0\", \"0\", \"115\",…\n$ penalty_amount            &lt;chr&gt; \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\",…\n$ interest_amount           &lt;chr&gt; \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\",…\n$ reduction_amount          &lt;chr&gt; \"0\", \"65\", \"95\", \"45\", \"0\", \"0\", \"0\", \"115\",…\n$ payment_amount            &lt;chr&gt; \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\",…\n$ amount_due                &lt;chr&gt; \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\",…\n$ precinct                  &lt;chr&gt; \"000\", \"025\", \"000\", \"104\", \"000\", \"000\", \"0…\n$ issuing_agency            &lt;chr&gt; \"NYS PARKS POLICE\", \"POLICE DEPARTMENT\", \"PO…\n$ violation_time            &lt;chr&gt; NA, \"00:00A\", \"06:49A\", NA, \"00:00A\", NA, \"0…\n$ county                    &lt;chr&gt; NA, NA, \"Q\", NA, \"Q\", NA, \"Q\", NA, \"K\", \"NY\"…\n$ violation_status          &lt;chr&gt; NA, NA, \"HEARING HELD-NOT GUILTY\", NA, \"HEAR…\n$ issue_date                &lt;chr&gt; NA, NA, NA, NA, NA, NA, NA, NA, NA, NA, NA, …\n$ judgment_entry_date       &lt;chr&gt; NA, NA, NA, NA, NA, NA, NA, NA, NA, NA, NA, …\n$ summons_image.url         &lt;chr&gt; \"http://nycserv.nyc.gov/NYCServWeb/ShowImage…\n$ summons_image.description &lt;chr&gt; \"View Summons\", \"View Summons\", \"View Summon…\n\n# Convert numeric variables\ncamera &lt;- camera %&gt;%\n  mutate(across(\n    c(\"fine_amount\",\"interest_amount\",\"reduction_amount\",\"payment_amount\",\n      \"amount_due\",\"penalty_amount\"),\n    ~as.numeric(.)\n  ))\n\n# Filter valid dates\ncamera &lt;- camera %&gt;%\n  filter(str_detect(issue_date, \"^\\\\d{4}-\\\\d{2}-\\\\d{2}T\"))\ncamera$issue_date &lt;- as.Date(camera$issue_date)",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Law Firm Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/law_firm_analysis.html#issuing-agency-and-payment-amount",
+    "href": "chapters/law_firm_analysis.html#issuing-agency-and-payment-amount",
+    "title": "3  Law Firm Analysis",
+    "section": "4.4 1. Issuing Agency and Payment Amount",
+    "text": "4.4 1. Issuing Agency and Payment Amount\n\n4.4.1 Visualization\n\nggplot(camera, aes(x = issuing_agency, y = payment_amount)) +\n  geom_boxplot(fill = \"steelblue\", color = \"gray30\") +\n  coord_flip() +\n  theme_minimal() +\n  labs(title = \"Payment Amount by Issuing Agency\",\n       x = \"Issuing Agency\", y = \"Payment Amount ($)\")\n\n\n\n\nBoxplot showing distribution of payment amounts for each issuing agency. Each box represents the median, interquartile range, and potential outliers, allowing comparison of payment patterns across agencies.\n\n\n\n\n\n[!callout-note] Boxplots are useful for visualizing distribution and outliers. Notice that extreme values can heavily influence means, so median comparisons or trimmed means may sometimes be more informative.\n\n\n\n4.4.2 Descriptive Statistics\n\nfavstats(payment_amount ~ issuing_agency, data = camera) %&gt;%\n  arrange(desc(mean))\n\n                       issuing_agency    min     Q1 median       Q3    max\n1            HEALTH DEPARTMENT POLICE 243.81 243.81 243.81 243.8100 243.81\n2         SEA GATE ASSOCIATION POLICE 190.00 190.00 190.00 190.0000 190.00\n3                     FIRE DEPARTMENT 180.00 180.00 180.00 180.0000 180.00\n4  NYS OFFICE OF MENTAL HEALTH POLICE   0.00 180.00 180.00 190.0000 210.00\n5                      PORT AUTHORITY   0.00 180.00 180.00 190.0000 242.76\n6           ROOSEVELT ISLAND SECURITY   0.00 135.00 180.00 190.0000 246.68\n7                    NYS PARKS POLICE   0.00   0.00 180.00 190.0000 242.58\n8                   POLICE DEPARTMENT   0.00  65.00 180.00 190.0000 260.00\n9                    PARKS DEPARTMENT   0.00  90.00 180.00 190.0000 245.28\n10      TAXI AND LIMOUSINE COMMISSION 125.00 125.00 125.00 125.0000 125.00\n11   HEALTH AND HOSPITAL CORP. POLICE   0.00   0.00 180.00 190.0000 245.64\n12                           CON RAIL   0.00   0.00  95.00 228.8875 243.87\n13       DEPARTMENT OF TRANSPORTATION   0.00  50.00  75.00 125.0000 690.04\n14                            TRAFFIC   0.00  65.00 115.00 115.0000 245.79\n15                  TRANSIT AUTHORITY   0.00   0.00  75.00 125.0000 190.00\n16           DEPARTMENT OF SANITATION   0.00  48.75  65.00 115.0000 115.00\n17               LONG ISLAND RAILROAD   0.00   0.00   0.00   0.0000   0.00\n        mean        sd     n missing\n1  243.81000        NA     1       0\n2  190.00000   0.00000     2       0\n3  180.00000        NA     1       0\n4  161.33333  65.99423    15       0\n5  150.49319  80.53742    47       0\n6  149.16083  90.57967    24       0\n7  142.50970  90.27092    33       0\n8  136.71574  82.82498   190       0\n9  128.47736  78.92728   144       0\n10 125.00000        NA     1       0\n11 124.71373  98.60130    51       0\n12 112.62000 124.87146     6       0\n13  99.52878  82.88425 87272       0\n14  94.59362  44.47453 12091       0\n15  78.00000  82.05181     5       0\n16  66.25000  45.48351    12       0\n17   0.00000        NA     1       0\n\n\n\n\n4.4.3 Inferential Statistics\n\nanova_agency &lt;- aov(payment_amount ~ issuing_agency, data = camera)\nsummary(anova_agency)\n\n                  Df    Sum Sq Mean Sq F value Pr(&gt;F)    \nissuing_agency    16   1063475   66467   10.59 &lt;2e-16 ***\nResiduals      99879 627057911    6278                   \n---\nSignif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1\n\nsupernova(anova_agency)\n\n Analysis of Variance Table (Type III SS)\n Model: payment_amount ~ issuing_agency\n\n                                    SS    df        MS      F   PRE     p\n ----- --------------- | ------------- ----- --------- ------ ----- -----\n Model (error reduced) |   1063475.474    16 66467.217 10.587 .0017 .0000\n Error (from model)    | 627057911.207 99879  6278.176                   \n ----- --------------- | ------------- ----- --------- ------ ----- -----\n Total (empty model)   | 628121386.681 99895  6287.816                   \n\n\n\n\n4.4.4 Interpretation\nIf the F-value is large and p &lt; .05, there are statistically significant differences in mean payment amounts between issuing agencies.\nThough, the PRE (Proportion Reduction in Error) shows how much variance is explained. A small PRE (less than 0.05) means minimal real-world impact.\nAny differences likely reflect agency-specific violation types rather than behavioral differences.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Law Firm Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/law_firm_analysis.html#tri-state-drivers-ny-nj-ct-and-payment-amount",
+    "href": "chapters/law_firm_analysis.html#tri-state-drivers-ny-nj-ct-and-payment-amount",
+    "title": "3  Law Firm Analysis",
+    "section": "4.5 2. Tri-State Drivers (NY, NJ, CT) and Payment Amount",
+    "text": "4.5 2. Tri-State Drivers (NY, NJ, CT) and Payment Amount\n\n4.5.1 Visualization\n\nggplot(camera %&gt;% filter(state %in% c(\"NY\",\"NJ\",\"CT\")),\n       aes(x = state, y = payment_amount)) +\n  geom_boxplot(fill = \"tan\", color = \"gray30\") +\n  theme_minimal() +\n  labs(title = \"Payment Amount by Driver State (Tri-State Area)\",\n       x = \"Driver State\", y = \"Payment Amount ($)\")\n\n\n\n\nBoxplot showing distribution of payment amounts for drivers from the tri-state area (NY, NJ, CT). Highlights differences in payment behavior and variability between states.\n\n\n\n\n\n\n4.5.2 Descriptive Statistics\n\nfavstats(payment_amount ~ state, data = camera) %&gt;%\n  filter(state %in% c(\"NY\",\"NJ\",\"CT\")) %&gt;%\n  arrange(desc(mean))\n\n  state min Q1 median  Q3    max     mean       sd     n missing\n1    NJ   0 50     75 115 682.35 101.5746 89.97170  8654       0\n2    NY   0 50     75 125 690.04 101.0984 80.92892 79527       0\n3    CT   0 50     75 100 276.57  80.6627 46.07849  1457       0\n\n\n\n\n4.5.3 Inferential Statistics\n\ntri_state &lt;- camera %&gt;% filter(state %in% c(\"NY\",\"NJ\",\"CT\"))\nanova_state &lt;- aov(payment_amount ~ state, data = tri_state)\nsummary(anova_state)\n\n               Df    Sum Sq Mean Sq F value Pr(&gt;F)    \nstate           2    603090  301545    45.5 &lt;2e-16 ***\nResiduals   89635 593991398    6627                   \n---\nSignif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1\n\nsupernova(anova_state)\n\n Analysis of Variance Table (Type III SS)\n Model: payment_amount ~ state\n\n                                    SS    df         MS      F   PRE     p\n ----- --------------- | ------------- ----- ---------- ------ ----- -----\n Model (error reduced) |    603089.883     2 301544.941 45.504 .0010 .0000\n Error (from model)    | 593991397.710 89635   6626.780                   \n ----- --------------- | ------------- ----- ---------- ------ ----- -----\n Total (empty model)   | 594594487.593 89637   6633.360                   \n\n\n\n\n4.5.4 Interpretation\nA significant p-value (&lt; .05) means payment amounts differ among NY, NJ, and CT drivers.\nIf out-of-state drivers (NJ or CT) pay more, this could show processing delays or additional penalties.\nEven with statistical significance, small PRE values would suggest that differences are limited.\nThe firm might focus marketing on out-of-state drivers if they tend to pay higher amounts.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Law Firm Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/law_firm_analysis.html#county-and-payment-amount",
+    "href": "chapters/law_firm_analysis.html#county-and-payment-amount",
+    "title": "3  Law Firm Analysis",
+    "section": "4.6 3. County and Payment Amount",
+    "text": "4.6 3. County and Payment Amount\n\n4.6.1 Clean County Names\n\ncamera &lt;- camera %&gt;%\n  mutate(county = case_when(\n    county == \"K\" ~ \"Kings County\",\n    county == \"Q\" ~ \"Queens County\",\n    county == \"BX\" ~ \"Bronx County\",\n    county == \"NY\" ~ \"New York County\",\n    county == \"R\" ~ \"Richmond County\",\n    TRUE ~ county\n  ))\n\n\n\n4.6.2 Visualization\n\nggplot(camera %&gt;% filter(!is.na(county) & county != \"\"),\n       aes(x = county, y = payment_amount)) +\n  geom_boxplot(fill = \"lightgreen\", color = \"gray30\") +\n  coord_flip() +\n  theme_minimal() +\n  labs(title = \"Payment Amount by County\",\n       x = \"County\", y = \"Payment Amount ($)\")\n\n\n\n\nBoxplot showing distribution of payment amounts across New York City counties. Helps identifiy geographic patterns in payments and potential focus areas for strategic interventions.\n\n\n\n\n\n\n4.6.3 Descriptive Statistics\n\nfavstats(payment_amount ~ county, data = camera) %&gt;%\n  arrange(desc(mean))\n\n            county min  Q1 median     Q3    max      mean        sd     n\n1             RICH 180 180    180 180.00 180.00 180.00000        NA     1\n2  Richmond County   0  65    180 180.00 245.79 139.67920  80.35405   863\n3            Bronx 115 115    115 115.00 115.00 115.00000        NA     1\n4              Qns 115 115    115 115.00 115.00 115.00000        NA     1\n5               BK   0  50     75 100.00 690.04 113.54971 131.50278 14560\n6    Queens County   0  65    115 125.00 244.46 102.35114  52.58054   983\n7               MN   0  50     50 125.06 281.80 100.54274  73.46670 14518\n8     Bronx County   0  65     75 160.00 245.64 100.32037  67.45720   243\n9  New York County   0  65    115 115.00 260.00  92.95323  38.30536  8950\n10    Kings County   0  65     65 115.00 243.81  86.09225  49.12610  1547\n11              QN   0  50     50 100.00 283.03  82.35782  60.30923 16373\n12              ST   0  50     50  75.00 250.00  69.66361  45.80596   485\n13           Kings   0   0      0   0.00   0.00   0.00000        NA     1\n   missing\n1        0\n2        0\n3        0\n4        0\n5        0\n6        0\n7        0\n8        0\n9        0\n10       0\n11       0\n12       0\n13       0\n\n\n\n\n4.6.4 Inferential Statistics\n\ncounty_clean &lt;- camera %&gt;% filter(!is.na(county) & county != \"\")\nanova_county &lt;- aov(payment_amount ~ county, data = county_clean)\nsummary(anova_county)\n\n               Df    Sum Sq Mean Sq F value Pr(&gt;F)    \ncounty         12   9978556  831546   116.7 &lt;2e-16 ***\nResiduals   58513 416929615    7125                   \n---\nSignif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1\n\nsupernova(anova_county)\n\n Analysis of Variance Table (Type III SS)\n Model: payment_amount ~ county\n\n                                    SS    df         MS       F   PRE     p\n ----- --------------- | ------------- ----- ---------- ------- ----- -----\n Model (error reduced) |   9978556.010    12 831546.334 116.701 .0234 .0000\n Error (from model)    | 416929614.778 58513   7125.419                    \n ----- --------------- | ------------- ----- ---------- ------- ----- -----\n Total (empty model)   | 426908170.788 58525   7294.458                    \n\n\n\n\n4.6.5 Interpretation\nA significant ANOVA indicates payment amounts vary by county.\nThis could reflect local enforcement intensity or differences in violation types.\nIf PRE is relatively larger here than in the previous analyses, county may be the most useful predictor for marketing strategy.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Law Firm Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/law_firm_analysis.html#final-summary",
+    "href": "chapters/law_firm_analysis.html#final-summary",
+    "title": "3  Law Firm Analysis",
+    "section": "4.7 Final Summary",
+    "text": "4.7 Final Summary\nAcross all analyses, issuing agency, driver state, and county show statistically significant differences in payment amounts, primarily because of the very large dataset.\nHowever, only county likely represents meaningful differences related to enforcement or geographic patterns.\nThe law firm should prioritize county in its marketing strategy, focusing advertising and outreach in areas with higher average payment amounts.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Law Firm Analysis</span>"
+    ]
+  }
+]

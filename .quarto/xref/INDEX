@@ -1,0 +1,38 @@
+{
+  "index.qmd": {
+    "index.html": "eac93916"
+  },
+  "chapters/about.qmd": {
+    "about.html": "b44bf725"
+  },
+  "chapters/rscript_to_rmd.qmd": {
+    "rscript_to_rmd.html": "859f120c"
+  },
+  "chapters/law_firm_analysis.qmd": {
+    "law_firm_analysis.html": "f654d1b0"
+  },
+  "chapters/exercise_sleep_analytics.qmd": {
+    "exercise_sleep_analytics.html": "5de943cc"
+  },
+  "chapters/nba_team_performance.qmd": {
+    "nba_team_performance.html": "303653f4"
+  },
+  "chapters/florida_crime_analytics.qmd": {
+    "florida_crime_analytics.html": "c3e5f6a4"
+  },
+  "chapters/streaming_analytics.qmd": {
+    "streaming_analytics.html": "afffaf2b"
+  },
+  "chapters/wage_analytics.qmd": {
+    "wage_analytics.html": "3402721f"
+  },
+  "chapters/rmd_shiny_nyc311.qmd": {
+    "rmd_shiny_nyc311.html": "5a6d1903"
+  },
+  "chapters/references.qmd": {
+    "references.html": "7055ab30"
+  },
+  "chapters/final_reflection.qmd": {
+    "final_reflection.html": "52eefe5a"
+  }
+}

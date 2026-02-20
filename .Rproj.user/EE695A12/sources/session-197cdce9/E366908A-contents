@@ -1,0 +1,32 @@
+project:
+  type: book
+
+book:
+  title: "My Portfolio"
+  author: "Emma Valentina Tupone"
+  chapters:
+    - index.qmd
+    - chapters/rscript_to_rmd.qmd
+    - chapters/law_firm_analysis.qmd
+    - chapters/exercise_sleep_analytics.qmd
+    - chapters/nba_team_performance.qmd
+    - chapters/florida_crime_analytics.qmd
+    - chapters/streaming_analytics.qmd
+    - chapters/wage_analytics.qmd
+    - chapters/rmd_shiny_nyc311.qmd
+    - chapters/references.qmd
+    - chapters/final_reflection.qmd
+
+
+bibliography: references.bib
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+  pdf:
+    documentclass: scrreprt
+
+editor: visual
+

@@ -1,0 +1,20 @@
+---
+title: "Data-Driven Insights in Psychology"
+subtitle: "Reproducible Analyes Using R"
+author: "Emma Valentina Tupone"
+format: html
+---
+
+## About This Portfolio
+
+This book is a compilation of data analyses completed as part of **PSYC 7750G: Reproducible Psychological Research (Fall 2025)**.
+
+It integrates multiple assignments exploring real-world datasets — including NYC Open Data, survey data on streaming preferences, and wage outcomes — using R for data cleaning, visualization, and statistical modeling.
+
+The goal is to demonstrate **reproducible research practices**, from data wrangling to interpretation, while building skills in statistical reasoning, visualization, and reporting.
+
+Each chapter provides context, methods, and clear explanations so readers can follow and replicate the analyses independently.
+
+::: callout-note
+This portfolio was migrated from a Bookdown project to a Quarto Book to support modern reproducible publishing and professional presentation.
+:::

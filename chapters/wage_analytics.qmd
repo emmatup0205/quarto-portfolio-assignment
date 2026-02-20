@@ -1,0 +1,68 @@
+---
+title: "wage_analytics"
+author: "Emma Valentina Tupone"
+date: "`r Sys.Date()`"
+format: html
+---
+
+# Wage Analytics - Predicting High vs. Low Earners Using Logistic Regression
+
+## Chapter Introduction
+
+This assignment investigates wage outcomes using the **Wage dataset** from the ISLR package. We categorize wages into **High** and **Low** groups based on the median and aim to identify factors associated with higher earnings.
+
+The analysis demonstrates:
+
+1.  Descriptive comparisons of wage groups by **age** and **education**.
+2.  Group differences using **t-tests** and **ANOVA**.
+3.  Association tests using **Chi-Square** and effect size (Cramer's V).
+4.  Predictive modeling using **logistic regression**, including evaluation with **confusion matrices** and **ROC/AUC**.
+
+This chapter illustrates how demographic, job-related, and health variables contribute to wage outcomes and demonstrates predictive modeling for classification.
+
+```{r wage-setup, include=FALSE}
+#| label: wage-setup
+knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
+set.seed(12345)
+
+
+library(ISLR)
+library(dplyr)
+library(janitor)
+library(caTools)
+library(caret)
+library(pROC)
+library(DescTools)
+library(broom)
+library(knitr)
+```
+
+```{r load-wage}
+#| label: wage-load-data
+library(ISLR)
+data(Wage)
+wage <- Wage
+```
+
+```{r wage-load-data}
+#| label: wage-create-category
+data("Wage", package = "ISLR")
+w <- Wage
+
+# Create wage category based on the median
+med_wage <- median(w$wage, na.rm = TRUE)
+w <- w %>%
+dplyr::mutate(
+WageCategory = dplyr::case_when(
+wage > med_wage ~ "High",
+wage < med_wage ~ "Low",
+TRUE ~ NA_character_
+),
+WageCategory = factor(WageCategory, levels = c("Low", "High"))
+)
+
+
+table(w$WageCategory, useNA = "ifany")
+```
+
+> \[!callout-warning\] Note that any wages exactly equal to the median are assigned NA here. In practice, decide how to handle median ties to avoid losing data.

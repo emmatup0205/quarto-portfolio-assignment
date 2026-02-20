@@ -1,0 +1,17 @@
+{
+  "hash": "e0cc4ba15fe3d572c7fc8280a5f97f35",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"wage_analytics\"\nauthor: \"Emma Valentina Tupone\"\ndate: \"2026-02-20\"\nformat: html\n---\n\n# Wage Analytics - Predicting High vs. Low Earners Using Logistic Regression\n\n## Chapter Introduction\n\nThis assignment investigates wage outcomes using the **Wage dataset** from the ISLR package. We categorize wages into **High** and **Low** groups based on the median and aim to identify factors associated with higher earnings.\n\nThe analysis demonstrates:\n\n1.  Descriptive comparisons of wage groups by **age** and **education**.\n2.  Group differences using **t-tests** and **ANOVA**.\n3.  Association tests using **Chi-Square** and effect size (Cramer's V).\n4.  Predictive modeling using **logistic regression**, including evaluation with **confusion matrices** and **ROC/AUC**.\n\nThis chapter illustrates how demographic, job-related, and health variables contribute to wage outcomes and demonstrates predictive modeling for classification.\n\n\n\n\n::: {.cell}\n\n```{.r .cell-code}\nlibrary(ISLR)\ndata(Wage)\nwage <- Wage\n```\n:::\n\n\n\n::: {.cell}\n\n```{.r .cell-code}\ndata(\"Wage\", package = \"ISLR\")\nw <- Wage\n\n# Create wage category based on the median\nmed_wage <- median(w$wage, na.rm = TRUE)\nw <- w %>%\ndplyr::mutate(\nWageCategory = dplyr::case_when(\nwage > med_wage ~ \"High\",\nwage < med_wage ~ \"Low\",\nTRUE ~ NA_character_\n),\nWageCategory = factor(WageCategory, levels = c(\"Low\", \"High\"))\n)\n\n\ntable(w$WageCategory, useNA = \"ifany\")\n```\n\n::: {.cell-output .cell-output-stdout}\n\n```\n\n Low High <NA> \n1447 1483   70 \n```\n\n\n:::\n:::\n\n\n> \\[!callout-warning\\] Note that any wages exactly equal to the median are assigned NA here. In practice, decide how to handle median ties to avoid losing data.\n",
+    "supporting": [
+      "wage_analytics_files"
+    ],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

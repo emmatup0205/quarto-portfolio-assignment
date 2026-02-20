@@ -1,0 +1,31 @@
+{
+    "id": "773726DD",
+    "path": "~/Documents/R Quarto Assignment/redo-quarto-assignment/quarto-portfolio-assignment/chapters/rscript_to_rmd.qmd",
+    "project_path": "chapters/rscript_to_rmd.qmd",
+    "type": "quarto_markdown",
+    "hash": "0",
+    "contents": "",
+    "dirty": false,
+    "created": 1771384334953.0,
+    "source_on_save": false,
+    "relative_order": 3,
+    "properties": {
+        "rmdVisualMode": "true",
+        "rmdVisualWrapConfigured": "true",
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "15,0",
+        "scrollLine": "0",
+        "docOutlineVisible": "1",
+        "rmdVisualModeLocation": "3245:2081.5",
+        "rmdVisualCollapsedChunks": ""
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1771562109,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1771562110003,
+    "read_only": false,
+    "read_only_alternatives": []
+}

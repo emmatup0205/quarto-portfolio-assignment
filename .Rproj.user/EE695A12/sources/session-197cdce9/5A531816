@@ -1,0 +1,31 @@
+{
+    "id": "5A531816",
+    "path": "~/Documents/R Quarto Assignment/redo-quarto-assignment/quarto-portfolio-assignment/chapters/rmd_shiny_nyc311.qmd",
+    "project_path": "chapters/rmd_shiny_nyc311.qmd",
+    "type": "quarto_markdown",
+    "hash": "1158444077",
+    "contents": "",
+    "dirty": false,
+    "created": 1771384420548.0,
+    "source_on_save": false,
+    "relative_order": 10,
+    "properties": {
+        "rmdVisualMode": "true",
+        "rmdVisualWrapConfigured": "true",
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "81,0",
+        "scrollLine": "0",
+        "docOutlineVisible": "1",
+        "rmdVisualModeLocation": "3326:1494",
+        "rmdVisualCollapsedChunks": ""
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1771564044,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1771564044283,
+    "read_only": false,
+    "read_only_alternatives": []
+}

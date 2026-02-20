@@ -1,0 +1,125 @@
+---
+title: "R Script to R Markdown Report"
+author: "Emma Valentina Tupone"
+date: "`r Sys.Date()`"
+format: html
+---
+
+# R Script to R Markdown Report
+
+## Introduction
+
+This report explores the NYPD Shooting Incidents dataset using R. The workflow demonstrates how to acquire, clean, and visualize open-source data in a reproducible way.
+
+## Setup
+
+```{r script-setup, include=FALSE}
+#| label: setup
+knitr::opts_chunk$set(echo = TRUE)
+
+library(tidyverse)
+library(lubridate)
+library(knitr)
+library(janitor)
+```
+
+## Loading the Data
+
+```{r script-load-data}
+#| label: load-data
+# Load CSV from data folder
+shooting_data <- read_csv("../data/nypd_shootings.csv", skip = 1) %>%
+  clean_names()
+
+# Preview data
+head(shooting_data)
+
+# Show row count
+nrow(shooting_data)
+```
+
+The dataset contains `r nrow(shooting_data)` shooting incident records.
+
+## Data Cleaning
+
+```{r script-cleaning}
+#| label: cleaning
+shooting_clean <- shooting_data %>%
+  filter(!is.na(occur_date)) %>%
+  mutate(
+    occur_date = mdy(occur_date),   
+    occur_time = hm(occur_time),
+    hour = hour(occur_time),
+    
+    time_of_day = case_when(
+      hour >= 5 & hour < 12 ~ "Morning",
+      hour >= 12 & hour < 17 ~ "Afternoon",
+      hour >= 17 & hour < 21 ~ "Evening",
+      TRUE ~ "Night"
+    ),
+    
+    borough = str_to_title(boro)
+  )
+```
+
+I cleaned the dataset by removing rows with missing dates, creating a time-of-day variable, and standardizing borough names.
+
+> \[!callout-tip\] Cleaning data is a crucial step in reproducible analysis. Creating derived variables, like `time_of_day`, and standardizing categorical names ensures that your visualizations and summaries are accurate and interpretable.
+
+## Insights
+
+```{r script-insights}
+#| label: insights
+borough_counts <- shooting_clean %>%
+  count(borough, sort = TRUE)
+
+borough_counts
+```
+
+The borough with the most shootings is **`r borough_counts$borough[1]`**.
+
+```{r script-table}
+#| label: borough-table
+#| tbl: tbl-borough-counts
+kable(borough_counts, caption = "Distribution of Shooting Incidents by Borough")
+```
+
+## Visualizations
+
+```{r script-plot-timeofday}
+#| label: plot-timeofday
+#| fig: fig-shootings-timeofday
+ggplot(shooting_clean, aes(x = time_of_day)) +
+  geom_bar(fill = "steelblue") +
+  labs(
+    title = "Shooting Incidents by Time of Day",
+    x = "Time of Day",
+    y = "Count of Incidents"
+  ) +
+  theme_minimal()
+```
+
+The bar plot above shows how shootings are distributed across times of the day.
+
+```{r script-plot-borough}
+#| label: plot-borough
+#| fig: fig-shootings-borough
+ggplot(shooting_clean, aes(x = borough)) +
+  geom_bar(fill = "darkred") +
+  labs(
+    title = "Shooting Incidents by Borough",
+    x = "Borough",
+    y = "Count of Incidents"
+  ) +
+  theme_minimal()
+```
+
+This plot shows which boroughs experience the highest number of incidents.
+
+## Reflection
+
+Learning Quarto and R Markdown has shown me how to keep code, results, and explanations in one place. This improves transparency and reproducibility.
+
+This workflow will be especially useful for my future thesis research on climate change and peer anxiety/influence because it allows me to clearly document each analysis step and communicate findings effectively.
+
+Using reproducible reports also encourages clearer interpretation of results and improves how findings are shared with others.
